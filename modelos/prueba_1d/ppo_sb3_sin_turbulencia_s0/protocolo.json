@@ -1,0 +1,84 @@
+{
+  "codigo": {
+    "commit": "507928bb1ea897b899eaffe7019f8a8029ed6e8f",
+    "cambios_sin_commit_en_congelados": false,
+    "archivos_congelados": "config/congelados.txt"
+  },
+  "configuracion_entorno": {
+    "archivo": "modelos/prueba_1d/ppo_sb3_sin_turbulencia_s0/fixed_wing_config.json",
+    "sha256": "1db6a3597a7666f58a02f5b75cc1f96ba20dce4de295b0e64efa54affa699aec"
+  },
+  "simulador_sha256": {
+    "gym_fixed_wing/fixed_wing.py": "6babee2637e41b4171977be69aaccb1df6219165c023f56c927a55fd15ed8380",
+    "pyfly/pyfly.py": "2689902cf275cfd7ddd1c877be7de5e0f78a9c392eaf1920ff197014f9728657",
+    "pyfly/dryden.py": "24f4cec177707bb80483341cd6a6f9600d2769542bfae16bcecfb5a26c7f082c",
+    "pyfly/pyfly_config.json": "a567c7c47a6e7420f80dfb24d435b754667fb16a6309183a43ffc28ae2987e80"
+  },
+  "perfil_hiperparametros": "sb3",
+  "escenario": "sin_turbulencia",
+  "pasos_totales": 5000000,
+  "semilla": 0,
+  "semillas_actores": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+  ],
+  "algoritmo": "PPO (stable-baselines3)",
+  "hiperparametros": {
+    "n_actores": 6,
+    "clip_range_vf": null,
+    "n_steps": 2048,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "ent_coef": 0.0,
+    "clip_range": 0.2,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5
+  },
+  "clase_ppo": "PPO",
+  "perdida_critico": "mean((V - R)^2), sin recorte: la de stable_baselines3 PPO (ppo/ppo.py, linea 244)",
+  "politica": {
+    "net_arch": {
+      "pi": [
+        64,
+        64
+      ],
+      "vf": [
+        64,
+        64
+      ]
+    },
+    "activacion": "tanh",
+    "actor_y_critico": "separados: dos MLP [64, 64] sin capas compartidas; el extractor compartido (FlattenExtractor) no tiene parametros"
+  },
+  "normalizacion": {
+    "clase": "VecNormalize, como [C-train]",
+    "norm_obs": true,
+    "norm_reward": true,
+    "clip_obs": 10.0,
+    "clip_reward": 10.0,
+    "gamma": 0.99
+  },
+  "curriculo": {
+    "regla": "paper",
+    "incremento_si_progresivo": 0.25,
+    "inicial": 0.25,
+    "cooldown_inicial": 25,
+    "cooldown_tras_ajuste": 15,
+    "ventana_episodios": 100,
+    "regla_paper": "si tasa_exito > nivel: nivel = min(2*tasa_exito, 1)",
+    "regla_progresivo": "si tasa_exito > nivel: nivel = min(nivel + 0.25, 1)"
+  },
+  "episodio_max_pasos": 2000,
+  "fuentes": "REFERENCIAS_PROTOCOLO.md secciones 1-4",
+  "versiones": {
+    "stable_baselines3": "2.9.0",
+    "torch": "2.14.0+cpu"
+  }
+}

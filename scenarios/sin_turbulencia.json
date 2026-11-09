@@ -1,0 +1,13 @@
+{
+  "nombre": "sin_turbulencia",
+  "descripcion": "sin viento ni turbulencia; dominio de entrenamiento de Bohn et al. (2019) IV.C",
+  "w20_knots": null,
+  "viento_medio_mps": 0.0,
+  "sim_config_kw": {
+    "turbulence": false,
+    "rho": 1.225,
+    "wind_magnitude_min": 0.0,
+    "wind_magnitude_max": 0.0
+  },
+  "notas": "Solo tiene sentido como dominio de entrenamiento y como celda de control sin perturbacion."
+}

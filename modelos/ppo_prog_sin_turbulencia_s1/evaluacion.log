@@ -1,0 +1,28 @@
+commit 3fdcd060dec44d1b824e42abee009e58d1803927
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+  ppo  sin_turbulencia      exito(todos)= 45.0%  n=100
+  ppo  generico_light       exito(todos)= 48.0%  n=100
+  ppo  generico_moderate    exito(todos)= 59.0%  n=100
+  ppo  generico_severe      exito(todos)= 68.0%  n=100
+  ppo  mroc_tipico          exito(todos)= 58.0%  n=100
+  ppo  mroc_severo          exito(todos)= 62.0%  n=100
+  ppo  mroc_extremo         exito(todos)= 69.0%  n=100
+  ppo  control_densidad     exito(todos)= 64.0%  n=100
+
+=== resumen (formato Tabla III de Bøhn et al.) ===
+                controlador         escenario  exito_roll_pct  exito_pitch_pct  exito_Va_pct  exito_todos_pct  control_variation_s-1
+ppo_prog_sin_turbulencia_s1  control_densidad            69.0             97.0         100.0             64.0                  0.551
+ppo_prog_sin_turbulencia_s1    generico_light            61.0             90.0          99.0             48.0                  0.631
+ppo_prog_sin_turbulencia_s1 generico_moderate            69.0             93.0          99.0             59.0                  0.987
+ppo_prog_sin_turbulencia_s1   generico_severe            80.0             95.0         100.0             68.0                  1.316
+ppo_prog_sin_turbulencia_s1      mroc_extremo            76.0             97.0         100.0             69.0                  0.764
+ppo_prog_sin_turbulencia_s1       mroc_severo            68.0             96.0         100.0             62.0                  0.524
+ppo_prog_sin_turbulencia_s1       mroc_tipico            66.0             94.0          99.0             58.0                  0.429
+ppo_prog_sin_turbulencia_s1   sin_turbulencia            58.0             88.0          99.0             45.0                  0.395

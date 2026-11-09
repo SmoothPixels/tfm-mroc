@@ -1,0 +1,4 @@
+controlador,condicion,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+PID,light,100,100.0,100.0,100.0,100.0,1.134,2.009,6.594,0.292,1.366,10.776,0.958,2.308,38.951,0.487
+PID,moderate,100,99.0,96.0,95.0,92.0,0.832,2.21,20.983,0.402,1.674,24.703,0.894,3.094,78.886,0.781
+PID,severe,100,99.0,99.0,95.0,88.0,0.631,2.924,69.749,0.633,3.308,64.096,1.008,5.186,147.577,1.006

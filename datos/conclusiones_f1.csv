@@ -1,0 +1,7 @@
+agente,escenario,n_semillas,diferencia_exito_pts,ic90_inf_sin_corregir,ic90_sup_sin_corregir,p_holm_no_inferioridad,p_holm_superioridad,conclusion
+ppo_generico_light,todos,10,-8.2571,-13.3917,-3.1226,1.0,1.0,no concluyente
+ppo_mroc_severo,todos,10,-10.6143,-16.2929,-4.9357,1.0,1.0,no concluyente
+ppo_prog_generico_light,todos,10,-1.6429,-2.9622,-0.3235,0.0071,1.0,iguala
+ppo_prog_mroc_severo,todos,10,-11.7,-17.1951,-6.2049,1.0,1.0,no concluyente
+ppo_prog_sin_turbulencia,todos,10,-10.0143,-17.6242,-2.4044,1.0,1.0,no concluyente
+ppo_sin_turbulencia,todos,10,-8.1143,-15.0508,-1.1778,1.0,1.0,no concluyente

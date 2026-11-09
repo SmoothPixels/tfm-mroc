@@ -1,0 +1,13 @@
+{
+  "nombre": "mroc_severo",
+  "descripcion": "media del sostenido durante los reportes con cizalladura declarada WS R07 en 2012-2025 (298 de los 299 traen viento sostenido; 14.6 kt superficie)",
+  "w20_knots": 13.2,
+  "viento_medio_mps": 7.5,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.0502,
+    "wind_magnitude_min": 7.5,
+    "wind_magnitude_max": 7.5
+  },
+  "notas": "Densidad del MROC (elevacion 929 m, temperaturas del Valle Central)."
+}

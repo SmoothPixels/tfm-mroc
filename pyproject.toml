@@ -1,0 +1,38 @@
+# Configuracion de las herramientas de calidad del codigo. No es un paquete:
+# no hay [project] ni [build-system], y el entorno del experimento sigue siendo
+# requirements.lock.txt. Las herramientas van en un entorno aparte, porque no
+# importan el codigo y asi .venv sigue siendo identico al lock:
+#
+#     python -m venv .venv-dev
+#     .venv-dev/bin/pip install -r requirements-dev.txt
+#     .venv-dev/bin/ruff check .
+#     .venv-dev/bin/interrogate
+#
+# Sin tox: hay un solo entorno fijado y no se distribuye ningun paquete.
+
+[tool.ruff]
+# Solo como analizador: no se usa `ruff format`. Python 3.14 es el unico
+# con que se monta el entorno (setup.sh, requirements.lock.txt). Hasta el
+# 24 sep 2026 era py311, por la imagen de Docker con Python 3.11, que se
+# retiro (VERIFICACION.md 23).
+target-version = "py314"
+
+[tool.ruff.lint]
+# pycodestyle (E, W), pyflakes (F) y bugbear (B).
+select = ["E", "W", "F", "B"]
+# E501, linea larga: sin formateador, el largo de linea es estilo, no un
+# error (120 lineas pasan de 88 caracteres el 24 sep 2026).
+ignore = ["E501"]
+
+[tool.interrogate]
+# Cobertura de docstrings: el 100 % de lo publico de mroc/. Solo cuenta que
+# el docstring exista; su estilo no se comprueba, porque las reglas de estilo
+# de pydocstyle no sirven para docstrings en espanol.
+ignore-private = true           # __nombre
+ignore-semiprivate = true       # _nombre
+ignore-magic = true             # __repr__ y demas
+ignore-init-method = true       # __init__: lo documenta la clase
+ignore-nested-functions = true
+ignore-nested-classes = true
+fail-under = 100
+exclude = ["tests", "scripts", "fixed-wing-gym", ".venv", ".venv-dev"]

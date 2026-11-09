@@ -1,0 +1,5 @@
+condicion,n,por_posicion_var_control,por_posicion_establecimiento,exito_todos,pasos,var_control,establecimiento_todos,subida_pitch,sobreoscilacion_roll,orden_llegada
+none,100,100,100,100,97,97,97,98,97,97
+light,100,100,100,100,94,94,94,94,91,94
+moderate,100,100,100,100,94,94,94,94,83,94
+severe,100,49,56,95,89,60,89,90,62,51

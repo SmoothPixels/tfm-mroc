@@ -1,0 +1,154 @@
+=== 18:31:56 inicio ppo_sin_turbulencia ===
+Entrenando ppo_sin_turbulencia: 2,000,000 pasos, 6 actores, semilla 0
+      15360 pasos       16 s  exito=0.00  curriculo=0.25
+      30720 pasos       33 s  exito=0.00  curriculo=0.25
+      46080 pasos       49 s  exito=0.00  curriculo=0.25
+      61440 pasos       65 s  exito=0.00  curriculo=0.25
+      76800 pasos       81 s  exito=0.00  curriculo=0.25
+      92160 pasos       97 s  exito=0.00  curriculo=0.25
+     107520 pasos      113 s  exito=0.00  curriculo=0.25
+     122880 pasos      130 s  exito=0.00  curriculo=0.25
+     138240 pasos      146 s  exito=0.00  curriculo=0.25
+     153600 pasos      162 s  exito=0.00  curriculo=0.25
+     168960 pasos      179 s  exito=0.00  curriculo=0.25
+     184320 pasos      195 s  exito=0.00  curriculo=0.25
+     199680 pasos      211 s  exito=0.00  curriculo=0.25
+     215040 pasos      225 s  exito=0.00  curriculo=0.25
+     230400 pasos      237 s  exito=0.00  curriculo=0.25
+     245760 pasos      248 s  exito=0.00  curriculo=0.25
+     261120 pasos      260 s  exito=0.00  curriculo=0.25
+     276480 pasos      272 s  exito=0.00  curriculo=0.25
+     291840 pasos      283 s  exito=0.00  curriculo=0.25
+     307200 pasos      294 s  exito=0.00  curriculo=0.25
+     322560 pasos      306 s  exito=0.00  curriculo=0.25
+     337920 pasos      323 s  exito=0.00  curriculo=0.25
+     353280 pasos      334 s  exito=0.00  curriculo=0.25
+     368640 pasos      346 s  exito=0.00  curriculo=0.25
+     384000 pasos      357 s  exito=0.00  curriculo=0.25
+     399360 pasos      369 s  exito=0.00  curriculo=0.25
+     414720 pasos      380 s  exito=0.00  curriculo=0.25
+     430080 pasos      392 s  exito=0.00  curriculo=0.25
+     445440 pasos      403 s  exito=0.02  curriculo=0.25
+     460800 pasos      414 s  exito=0.03  curriculo=0.25
+     476160 pasos      428 s  exito=0.04  curriculo=0.25
+     491520 pasos      443 s  exito=0.05  curriculo=0.25
+     506880 pasos      458 s  exito=0.06  curriculo=0.25
+     522240 pasos      474 s  exito=0.08  curriculo=0.25
+     537600 pasos      490 s  exito=0.13  curriculo=0.25
+     552960 pasos      505 s  exito=0.19  curriculo=0.25
+     568320 pasos      521 s  exito=0.25  curriculo=0.25
+     583680 pasos      536 s  exito=0.29  curriculo=0.52
+     599040 pasos      552 s  exito=0.31  curriculo=0.52
+     614400 pasos      568 s  exito=0.35  curriculo=0.52
+     629760 pasos      583 s  exito=0.36  curriculo=0.52
+     645120 pasos      599 s  exito=0.35  curriculo=0.52
+     660480 pasos      615 s  exito=0.36  curriculo=0.52
+     675840 pasos      630 s  exito=0.39  curriculo=0.52
+     691200 pasos      647 s  exito=0.41  curriculo=0.52
+     706560 pasos      663 s  exito=0.44  curriculo=0.52
+     721920 pasos      678 s  exito=0.46  curriculo=0.52
+     737280 pasos      694 s  exito=0.45  curriculo=0.52
+     752640 pasos      710 s  exito=0.39  curriculo=0.52
+     768000 pasos      726 s  exito=0.36  curriculo=0.52
+     783360 pasos      742 s  exito=0.36  curriculo=0.52
+     798720 pasos      758 s  exito=0.36  curriculo=0.52
+     814080 pasos      774 s  exito=0.34  curriculo=0.52
+     829440 pasos      790 s  exito=0.34  curriculo=0.52
+     844800 pasos      805 s  exito=0.37  curriculo=0.52
+     860160 pasos      822 s  exito=0.36  curriculo=0.52
+     875520 pasos      838 s  exito=0.36  curriculo=0.52
+     890880 pasos      855 s  exito=0.37  curriculo=0.52
+     906240 pasos      871 s  exito=0.37  curriculo=0.52
+     921600 pasos      887 s  exito=0.37  curriculo=0.52
+     936960 pasos      903 s  exito=0.41  curriculo=0.52
+     952320 pasos      919 s  exito=0.44  curriculo=0.52
+     967680 pasos      936 s  exito=0.46  curriculo=0.52
+     983040 pasos      952 s  exito=0.47  curriculo=0.52
+     998400 pasos      968 s  exito=0.49  curriculo=0.52
+    1013760 pasos      984 s  exito=0.51  curriculo=0.52
+    1029120 pasos     1000 s  exito=0.50  curriculo=0.52
+    1044480 pasos     1017 s  exito=0.48  curriculo=0.52
+    1059840 pasos     1032 s  exito=0.50  curriculo=0.52
+    1075200 pasos     1044 s  exito=0.52  curriculo=0.52
+    1090560 pasos     1056 s  exito=0.51  curriculo=0.52
+    1105920 pasos     1067 s  exito=0.52  curriculo=0.52
+    1121280 pasos     1079 s  exito=0.51  curriculo=0.52
+    1136640 pasos     1092 s  exito=0.47  curriculo=0.52
+    1152000 pasos     1103 s  exito=0.44  curriculo=0.52
+    1167360 pasos     1115 s  exito=0.44  curriculo=0.52
+    1182720 pasos     1127 s  exito=0.45  curriculo=0.52
+    1198080 pasos     1139 s  exito=0.43  curriculo=0.52
+    1213440 pasos     1151 s  exito=0.43  curriculo=0.52
+    1228800 pasos     1164 s  exito=0.44  curriculo=0.52
+    1244160 pasos     1177 s  exito=0.46  curriculo=0.52
+    1259520 pasos     1190 s  exito=0.46  curriculo=0.52
+    1274880 pasos     1203 s  exito=0.45  curriculo=0.52
+    1290240 pasos     1220 s  exito=0.45  curriculo=0.52
+    1305600 pasos     1236 s  exito=0.45  curriculo=0.52
+    1320960 pasos     1253 s  exito=0.46  curriculo=0.52
+    1336320 pasos     1270 s  exito=0.50  curriculo=0.52
+    1351680 pasos     1287 s  exito=0.52  curriculo=0.52
+    1367040 pasos     1304 s  exito=0.51  curriculo=0.52
+    1382400 pasos     1320 s  exito=0.49  curriculo=0.52
+    1397760 pasos     1336 s  exito=0.50  curriculo=0.52
+    1413120 pasos     1353 s  exito=0.52  curriculo=0.52
+    1428480 pasos     1369 s  exito=0.55  curriculo=1.00
+    1443840 pasos     1386 s  exito=0.55  curriculo=1.00
+    1459200 pasos     1403 s  exito=0.55  curriculo=1.00
+    1474560 pasos     1420 s  exito=0.53  curriculo=1.00
+    1489920 pasos     1437 s  exito=0.54  curriculo=1.00
+    1505280 pasos     1453 s  exito=0.51  curriculo=1.00
+    1520640 pasos     1470 s  exito=0.48  curriculo=1.00
+    1536000 pasos     1486 s  exito=0.43  curriculo=1.00
+    1551360 pasos     1503 s  exito=0.40  curriculo=1.00
+    1566720 pasos     1520 s  exito=0.37  curriculo=1.00
+    1582080 pasos     1536 s  exito=0.32  curriculo=1.00
+    1597440 pasos     1566 s  exito=0.29  curriculo=1.00
+    1612800 pasos     1583 s  exito=0.26  curriculo=1.00
+    1628160 pasos     1600 s  exito=0.18  curriculo=1.00
+    1643520 pasos     1616 s  exito=0.13  curriculo=1.00
+    1658880 pasos     1633 s  exito=0.14  curriculo=1.00
+    1674240 pasos     1650 s  exito=0.13  curriculo=1.00
+    1689600 pasos     1668 s  exito=0.11  curriculo=1.00
+    1704960 pasos     1686 s  exito=0.10  curriculo=1.00
+    1720320 pasos     1706 s  exito=0.07  curriculo=1.00
+    1735680 pasos     1724 s  exito=0.06  curriculo=1.00
+    1751040 pasos     1742 s  exito=0.05  curriculo=1.00
+    1766400 pasos     1759 s  exito=0.05  curriculo=1.00
+    1781760 pasos     1776 s  exito=0.05  curriculo=1.00
+    1797120 pasos     1794 s  exito=0.05  curriculo=1.00
+    1812480 pasos     1811 s  exito=0.05  curriculo=1.00
+    1827840 pasos     1825 s  exito=0.05  curriculo=1.00
+    1843200 pasos     1838 s  exito=0.06  curriculo=1.00
+    1858560 pasos     1851 s  exito=0.05  curriculo=1.00
+    1873920 pasos     1864 s  exito=0.04  curriculo=1.00
+    1889280 pasos     1876 s  exito=0.03  curriculo=1.00
+    1904640 pasos     1889 s  exito=0.03  curriculo=1.00
+    1920000 pasos     1902 s  exito=0.04  curriculo=1.00
+    1935360 pasos     1914 s  exito=0.04  curriculo=1.00
+    1950720 pasos     1927 s  exito=0.04  curriculo=1.00
+    1966080 pasos     1939 s  exito=0.04  curriculo=1.00
+    1981440 pasos     1952 s  exito=0.06  curriculo=1.00
+    1996800 pasos     1964 s  exito=0.08  curriculo=1.00
+
+Listo en 32.8 min (1,017 pasos/s). Total 2,000,640 pasos. Nivel de curriculo final: 1.00. Guardado en modelos/ppo_sin_turbulencia/
+=== 19:04:47 fin ppo_sin_turbulencia (exit 0) ===
+=== 19:04:47 inicio ppo_generico_light ===
+Process ForkServerProcess-6:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/vec_env/subproc_vec_env.py", line 33, in _worker
+    cmd, data = remote.recv()
+                ~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 260, in recv
+    buf = self._recv_bytes()
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 451, in _recv_bytes
+    buf = self._recv(4)
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 416, in _recv
+    chunk = read(handle, to_read)
+ConnectionResetError: [Errno 104] Connection reset by peer

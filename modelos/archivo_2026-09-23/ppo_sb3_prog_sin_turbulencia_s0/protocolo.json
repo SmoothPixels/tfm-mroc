@@ -1,0 +1,58 @@
+{
+  "perfil_hiperparametros": "sb3",
+  "hiperparametros_efectivos": {
+    "n_steps": 2048,
+    "batch_size": 64,
+    "n_epochs": 10,
+    "learning_rate": 0.0003,
+    "ent_coef": 0.0,
+    "clip_range": 0.2,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5
+  },
+  "escenario": "sin_turbulencia",
+  "pasos_totales": 2000000,
+  "semilla": 0,
+  "algoritmo": "PPO (stable-baselines3)",
+  "hiperparametros": {
+    "n_actores": 6,
+    "n_steps": 128,
+    "n_minibatches": 4,
+    "batch_size": 192,
+    "n_epochs": 4,
+    "learning_rate": 0.00025,
+    "ent_coef": 0.01,
+    "clip_range": 0.2,
+    "clip_range_vf": 0.2,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5
+  },
+  "politica": {
+    "net_arch": [
+      64,
+      64
+    ],
+    "activacion": "tanh"
+  },
+  "normalizacion": "VecNormalize(norm_obs, norm_reward), como [C-train]",
+  "curriculo": {
+    "regla": "progresivo",
+    "incremento_si_progresivo": 0.25,
+    "inicial": 0.25,
+    "cooldown_inicial": 25,
+    "cooldown_tras_ajuste": 15,
+    "ventana_episodios": 100,
+    "regla_paper": "si tasa_exito > nivel: nivel = min(2*tasa_exito, 1)",
+    "regla_progresivo": "si tasa_exito > nivel: nivel = min(nivel + 0.25, 1)"
+  },
+  "episodio_max_pasos": 2000,
+  "fuentes": "REFERENCIAS_PROTOCOLO.md secciones 1-4",
+  "versiones": {
+    "stable_baselines3": "2.9.0",
+    "torch": "2.14.0+cpu"
+  }
+}

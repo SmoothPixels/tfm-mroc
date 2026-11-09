@@ -1,0 +1,9 @@
+controlador,escenario,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+ppo_generico_light_s4,control_densidad,100,100.0,91.0,100.0,90.0,0.82,1.677,8.292,0.46,2.829,40.382,1.405,2.351,15.079,0.665
+ppo_generico_light_s4,generico_light,100,100.0,86.0,100.0,85.0,0.78,1.678,7.769,0.442,2.649,38.844,1.477,2.279,14.634,0.74
+ppo_generico_light_s4,generico_moderate,100,100.0,90.0,100.0,90.0,0.771,1.677,8.141,0.453,2.918,40.457,1.368,2.348,19.697,1.233
+ppo_generico_light_s4,generico_severe,100,100.0,93.0,100.0,92.0,0.759,1.681,9.617,0.5,3.268,42.6,1.35,2.494,33.059,1.664
+ppo_generico_light_s4,mroc_extremo,100,100.0,93.0,100.0,93.0,0.781,1.671,8.338,0.451,2.999,41.84,1.478,2.409,20.37,0.943
+ppo_generico_light_s4,mroc_severo,100,100.0,90.0,100.0,89.0,0.816,1.675,8.193,0.457,2.854,40.127,1.453,2.305,14.821,0.617
+ppo_generico_light_s4,mroc_tipico,100,100.0,89.0,100.0,88.0,0.816,1.671,8.329,0.432,2.642,40.166,1.462,2.3,14.454,0.468
+ppo_generico_light_s4,sin_turbulencia,100,100.0,83.0,100.0,82.0,0.78,1.658,8.224,0.41,2.325,38.973,1.214,2.241,12.281,0.335

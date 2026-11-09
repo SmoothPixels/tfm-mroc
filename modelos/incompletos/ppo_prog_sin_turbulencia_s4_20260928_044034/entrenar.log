@@ -1,0 +1,137 @@
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+Entrenando ppo_prog_sin_turbulencia_s4: 5,000,000 pasos, 6 actores, semilla 4, perfil paper, curriculo progresivo
+      15360 pasos       38 s  exito=0.00  curriculo=0.25
+      30720 pasos       75 s  exito=0.00  curriculo=0.25
+      46080 pasos      112 s  exito=0.00  curriculo=0.25
+      61440 pasos      149 s  exito=0.00  curriculo=0.25
+      76800 pasos      186 s  exito=0.00  curriculo=0.25
+      92160 pasos      223 s  exito=0.00  curriculo=0.25
+     107520 pasos      260 s  exito=0.00  curriculo=0.25
+     122880 pasos      297 s  exito=0.00  curriculo=0.25
+     138240 pasos      334 s  exito=0.00  curriculo=0.25
+     153600 pasos      371 s  exito=0.00  curriculo=0.25
+     168960 pasos      407 s  exito=0.00  curriculo=0.25
+     184320 pasos      444 s  exito=0.00  curriculo=0.25
+     199680 pasos      479 s  exito=0.00  curriculo=0.25
+     215040 pasos      512 s  exito=0.00  curriculo=0.25
+     230400 pasos      546 s  exito=0.00  curriculo=0.25
+     245760 pasos      579 s  exito=0.00  curriculo=0.25
+     261120 pasos      612 s  exito=0.00  curriculo=0.25
+     276480 pasos      646 s  exito=0.03  curriculo=0.25
+     291840 pasos      681 s  exito=0.07  curriculo=0.25
+     307200 pasos      715 s  exito=0.08  curriculo=0.25
+     322560 pasos      750 s  exito=0.10  curriculo=0.25
+     337920 pasos      785 s  exito=0.10  curriculo=0.25
+     353280 pasos      818 s  exito=0.15  curriculo=0.25
+     368640 pasos      853 s  exito=0.23  curriculo=0.25
+     384000 pasos      887 s  exito=0.28  curriculo=0.50
+     399360 pasos      921 s  exito=0.32  curriculo=0.50
+     414720 pasos      956 s  exito=0.38  curriculo=0.50
+     430080 pasos      991 s  exito=0.45  curriculo=0.50
+     445440 pasos     1026 s  exito=0.48  curriculo=0.50
+     460800 pasos     1061 s  exito=0.50  curriculo=0.50
+     476160 pasos     1096 s  exito=0.48  curriculo=0.50
+     491520 pasos     1132 s  exito=0.46  curriculo=0.50
+     506880 pasos     1166 s  exito=0.47  curriculo=0.50
+     522240 pasos     1201 s  exito=0.48  curriculo=0.50
+     537600 pasos     1236 s  exito=0.53  curriculo=0.75
+     552960 pasos     1271 s  exito=0.48  curriculo=0.75
+     568320 pasos     1307 s  exito=0.46  curriculo=0.75
+     583680 pasos     1343 s  exito=0.43  curriculo=0.75
+     599040 pasos     1379 s  exito=0.39  curriculo=0.75
+     614400 pasos     1415 s  exito=0.36  curriculo=0.75
+     629760 pasos     1450 s  exito=0.34  curriculo=0.75
+     645120 pasos     1486 s  exito=0.33  curriculo=0.75
+     660480 pasos     1523 s  exito=0.30  curriculo=0.75
+     675840 pasos     1558 s  exito=0.32  curriculo=0.75
+     691200 pasos     1595 s  exito=0.34  curriculo=0.75
+     706560 pasos     1630 s  exito=0.36  curriculo=0.75
+     721920 pasos     1667 s  exito=0.36  curriculo=0.75
+     737280 pasos     1703 s  exito=0.35  curriculo=0.75
+     752640 pasos     1740 s  exito=0.35  curriculo=0.75
+     768000 pasos     1776 s  exito=0.36  curriculo=0.75
+     783360 pasos     1812 s  exito=0.39  curriculo=0.75
+     798720 pasos     1848 s  exito=0.43  curriculo=0.75
+     814080 pasos     1884 s  exito=0.47  curriculo=0.75
+     829440 pasos     1920 s  exito=0.52  curriculo=0.75
+     844800 pasos     1957 s  exito=0.55  curriculo=0.75
+     860160 pasos     1994 s  exito=0.61  curriculo=0.75
+     875520 pasos     2031 s  exito=0.62  curriculo=0.75
+     890880 pasos     2068 s  exito=0.65  curriculo=0.75
+     906240 pasos     2104 s  exito=0.65  curriculo=0.75
+     921600 pasos     2141 s  exito=0.64  curriculo=0.75
+     936960 pasos     2179 s  exito=0.68  curriculo=0.75
+     952320 pasos     2216 s  exito=0.70  curriculo=0.75
+     967680 pasos     2253 s  exito=0.70  curriculo=0.75
+     983040 pasos     2289 s  exito=0.71  curriculo=0.75
+     998400 pasos     2327 s  exito=0.70  curriculo=0.75
+    1013760 pasos     2364 s  exito=0.69  curriculo=0.75
+    1029120 pasos     2401 s  exito=0.67  curriculo=0.75
+    1044480 pasos     2438 s  exito=0.69  curriculo=0.75
+    1059840 pasos     2475 s  exito=0.69  curriculo=0.75
+    1075200 pasos     2513 s  exito=0.71  curriculo=0.75
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>/mroc/entrenar_ppo.py", line 646, in <module>
+    main()
+    ~~~~^^
+  File "<repo>/mroc/entrenar_ppo.py", line 620, in main
+    modelo.learn(total_timesteps=restantes, callback=[cb, ckpt],
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                 reset_num_timesteps=not args.continuar)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/ppo/ppo.py", line 311, in learn
+    return super().learn(
+           ~~~~~~~~~~~~~^
+        total_timesteps=total_timesteps,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        progress_bar=progress_bar,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 324, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 218, in collect_rollouts
+    new_obs, rewards, dones, infos = env.step(clipped_actions)
+                                     ~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 222, in step
+    return self.step_wait()
+           ~~~~~~~~~~~~~~^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/vec_env/vec_normalize.py", line 181, in step_wait
+    obs, rewards, dones, infos = self.venv.step_wait()
+                                 ~~~~~~~~~~~~~~~~~~~^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/vec_env/subproc_vec_env.py", line 137, in step_wait
+    results = [remote.recv() for remote in self.remotes]
+               ~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 260, in recv
+    buf = self._recv_bytes()
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 451, in _recv_bytes
+    buf = self._recv(4)
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 420, in _recv
+    raise EOFError
+EOFError

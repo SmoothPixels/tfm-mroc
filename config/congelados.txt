@@ -1,0 +1,31 @@
+# Archivos que determinan como se entrena y se evalua cada agente del
+# reentrenamiento (REFERENCIAS_PROTOCOLO.md 9, punto 12). Los leen
+# scripts/lote_reentrenamiento.sh y mroc/entrenar_ppo.py:
+#   - una tanda no arranca si alguno tiene cambios sin commit, o si cambio
+#     desde el commit de la primera tanda (modelos/COMMIT_ENTRENAMIENTO);
+#   - protocolo.json de cada agente marca si alguno tenia cambios sin commit.
+# Los demas archivos (la memoria, la documentacion) se pueden editar mientras
+# se entrena, tambien los README de config/ y scenarios/. Una ruta o patron
+# de git por linea.
+mroc/env.py
+mroc/entrenar_ppo.py
+mroc/critico_ppo2.py
+mroc/dryden_mroc.py
+mroc/escenarios.py
+mroc/evaluar.py
+scenarios/*.json
+config/fixed_wing_config.json
+config/congelados.txt
+datos/test_set_wind_none_step20-20-3.npy
+patches/apply_gymnasium_patch.sh
+requirements.lock.txt
+scripts/lote_reentrenamiento.sh
+scripts/evaluar_tanda.sh
+scripts/tanda.sh
+scripts/reproducir.sh
+# Evaluacion descriptiva con los casos de los autores (REFERENCIAS_PROTOCOLO.md 9,
+# punto 15), anadida el 26 sep 2026, antes de la tanda 1.
+mroc/evaluar_casos_autores.py
+mroc/replica_paper.py
+mroc/diagnostico_pid.py
+scripts/evaluar_casos_autores.sh

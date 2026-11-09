@@ -1,0 +1,13 @@
+.venv/
+.venv-dev/
+__pycache__/
+*.pyc
+fixed-wing-gym/
+datos/viento_procesado.csv
+datos/MROC.csv
+datos/mroc_metar_crudo.csv
+modelos/.lote.lock
+logs/
+*.orig
+.DS_Store
+

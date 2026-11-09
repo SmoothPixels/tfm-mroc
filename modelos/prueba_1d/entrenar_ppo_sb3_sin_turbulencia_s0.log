@@ -1,0 +1,47 @@
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+Entrenando ppo_sb3_sin_turbulencia_s0: 5,000,000 pasos, 6 actores, semilla 0, perfil sb3, curriculo paper
+     245760 pasos      377 s  exito=0.10  curriculo=0.25
+     491520 pasos      763 s  exito=0.48  curriculo=0.92
+     737280 pasos     1163 s  exito=0.58  curriculo=0.92
+     983040 pasos     1571 s  exito=0.57  curriculo=0.92
+    1228800 pasos     1984 s  exito=0.60  curriculo=0.92
+    1474560 pasos     2398 s  exito=0.69  curriculo=0.92
+    1720320 pasos     2815 s  exito=0.65  curriculo=0.92
+    1966080 pasos     3234 s  exito=0.66  curriculo=0.92
+    2211840 pasos     3650 s  exito=0.56  curriculo=0.92
+    2457600 pasos     4070 s  exito=0.49  curriculo=0.92
+    2703360 pasos     4491 s  exito=0.29  curriculo=0.92
+    2949120 pasos     4913 s  exito=0.26  curriculo=0.92
+    3194880 pasos     5334 s  exito=0.20  curriculo=0.92
+    3440640 pasos     5754 s  exito=0.23  curriculo=0.92
+    3686400 pasos     6174 s  exito=0.26  curriculo=0.92
+    3932160 pasos     6593 s  exito=0.26  curriculo=0.92
+    4177920 pasos     7022 s  exito=0.17  curriculo=0.92
+    4423680 pasos     7443 s  exito=0.25  curriculo=0.92
+    4669440 pasos     7843 s  exito=0.26  curriculo=0.92
+    4915200 pasos     8151 s  exito=0.42  curriculo=0.92
+
+Listo en 137.5 min (606 pasos/s). Total 5,001,216 pasos. Nivel de curriculo final: 0.92. Guardado en modelos/prueba_1d/ppo_sb3_sin_turbulencia_s0/

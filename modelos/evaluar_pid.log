@@ -1,0 +1,24 @@
+commit f5d6b9658292ac1b65abe08efb61300af58b61d8
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+  pid  sin_turbulencia      exito(todos)=100.0%  n=100
+  pid  generico_light       exito(todos)=100.0%  n=100
+  pid  generico_moderate    exito(todos)=100.0%  n=100
+  pid  generico_severe      exito(todos)=100.0%  n=100
+  pid  mroc_tipico          exito(todos)= 99.0%  n=100
+  pid  mroc_severo          exito(todos)=100.0%  n=100
+  pid  mroc_extremo         exito(todos)=100.0%  n=100
+  pid  control_densidad     exito(todos)=100.0%  n=100
+
+=== resumen (formato Tabla III de Bøhn et al.) ===
+controlador         escenario  exito_roll_pct  exito_pitch_pct  exito_Va_pct  exito_todos_pct  control_variation_s-1
+        PID  control_densidad           100.0            100.0         100.0            100.0                  0.398
+        PID    generico_light           100.0            100.0         100.0            100.0                  0.428
+        PID generico_moderate           100.0            100.0         100.0            100.0                  0.693
+        PID   generico_severe           100.0            100.0         100.0            100.0                  0.972
+        PID      mroc_extremo           100.0            100.0         100.0            100.0                  0.555
+        PID       mroc_severo           100.0            100.0         100.0            100.0                  0.372
+        PID       mroc_tipico           100.0            100.0          99.0             99.0                  0.300
+        PID   sin_turbulencia           100.0            100.0         100.0            100.0                  0.241

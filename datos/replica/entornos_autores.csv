@@ -1,0 +1,13 @@
+controlador,condicion,entornos,casos_que_cuadran,exitos_comparables
+PID,none,6,94,100
+PID,light,6,94,100
+PID,moderate,6,87,93
+PID,severe,6,80,83
+RL_MLP,none,6,94,100
+RL_MLP,light,6,94,100
+RL_MLP,moderate,6,92,97
+RL_MLP,severe,6,85,91
+RL_CNN,none,6,94,100
+RL_CNN,light,6,94,100
+RL_CNN,moderate,6,94,100
+RL_CNN,severe,6,91,97

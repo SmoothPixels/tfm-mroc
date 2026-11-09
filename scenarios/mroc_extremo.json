@@ -1,0 +1,13 @@
+{
+  "nombre": "mroc_extremo",
+  "descripcion": "media de la racha durante los eventos WS R07 de 2012-2025 (27.5 kt superficie)",
+  "w20_knots": 25.0,
+  "viento_medio_mps": 14.17,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.0502,
+    "wind_magnitude_min": 14.17,
+    "wind_magnitude_max": 14.17
+  },
+  "notas": "Densidad del MROC (elevacion 929 m, temperaturas del Valle Central)."
+}

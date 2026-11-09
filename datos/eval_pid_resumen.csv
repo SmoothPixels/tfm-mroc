@@ -1,0 +1,9 @@
+controlador,escenario,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+PID,control_densidad,100,100.0,100.0,100.0,100.0,1.278,2.041,4.731,0.231,1.303,9.676,1.042,2.386,30.738,0.398
+PID,generico_light,100,100.0,100.0,100.0,100.0,1.314,2.037,3.97,0.229,1.294,9.589,1.005,2.23,28.522,0.428
+PID,generico_moderate,100,100.0,100.0,100.0,100.0,1.278,2.052,5.487,0.231,1.296,10.154,1.063,2.346,35.388,0.693
+PID,generico_severe,100,100.0,100.0,100.0,100.0,1.274,2.084,7.73,0.238,1.301,11.212,1.273,2.485,41.82,0.972
+PID,mroc_extremo,100,100.0,100.0,100.0,100.0,1.247,2.054,5.99,0.231,1.306,10.021,1.031,2.502,32.613,0.555
+PID,mroc_severo,100,100.0,100.0,100.0,100.0,1.281,2.041,4.748,0.231,1.302,9.607,1.029,2.383,32.065,0.372
+PID,mroc_tipico,100,100.0,100.0,99.0,99.0,1.304,2.038,4.02,0.229,1.301,9.562,1.056,2.252,30.918,0.3
+PID,sin_turbulencia,100,100.0,100.0,100.0,100.0,1.337,2.017,3.484,0.226,1.293,9.604,1.016,2.197,28.943,0.241

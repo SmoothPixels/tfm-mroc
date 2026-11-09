@@ -1,0 +1,27 @@
+=== 19:43:38 inicio ppo_sb3_generico_light ===
+Entrenando ppo_sb3_generico_light: 2,000,000 pasos, 6 actores, semilla 0, perfil sb3
+     245760 pasos      228 s  exito=0.01  curriculo=0.25
+     491520 pasos      460 s  exito=0.39  curriculo=0.54
+     737280 pasos      702 s  exito=0.46  curriculo=1.00
+     983040 pasos      948 s  exito=0.06  curriculo=1.00
+    1228800 pasos     1170 s  exito=0.22  curriculo=1.00
+    1474560 pasos     1389 s  exito=0.35  curriculo=1.00
+    1720320 pasos     1607 s  exito=0.39  curriculo=1.00
+    1966080 pasos     1825 s  exito=0.42  curriculo=1.00
+
+Listo en 31.0 min (1,076 pasos/s). Total 2,002,944 pasos. Nivel de curriculo final: 1.00. Guardado en modelos/ppo_sb3_generico_light/
+=== 20:14:39 fin ppo_sb3_generico_light (exit 0) ===
+=== 20:14:39 inicio ppo_sb3_mroc_severo ===
+Entrenando ppo_sb3_mroc_severo: 2,000,000 pasos, 6 actores, semilla 0, perfil sb3
+     245760 pasos      224 s  exito=0.00  curriculo=0.25
+     491520 pasos      450 s  exito=0.33  curriculo=0.54
+     737280 pasos      682 s  exito=0.43  curriculo=1.00
+     983040 pasos      921 s  exito=0.06  curriculo=1.00
+    1228800 pasos     1160 s  exito=0.09  curriculo=1.00
+    1474560 pasos     1379 s  exito=0.16  curriculo=1.00
+    1720320 pasos     1597 s  exito=0.23  curriculo=1.00
+    1966080 pasos     1813 s  exito=0.31  curriculo=1.00
+
+Listo en 30.8 min (1,084 pasos/s). Total 2,002,944 pasos. Nivel de curriculo final: 1.00. Guardado en modelos/ppo_sb3_mroc_severo/
+=== 20:45:29 fin ppo_sb3_mroc_severo (exit 0) ===
+=== LOTE SB3 COMPLETO 20:45:29 ===

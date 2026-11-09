@@ -1,0 +1,9 @@
+Prueba 1.d (REFERENCIAS_PROTOCOLO.md 1): ultima fila de entrenamiento.csv
+agente                                 pasos  nivel  exito  a nivel 1.0 desde
+ppo_paper_sin_turbulencia_s0       5,000,448   1.00   0.92    4,445,184 pasos
+ppo_sb3_sin_turbulencia_s0         5,001,216   0.92   0.49              nunca
+ppo_paper_sin_turbulencia_s1       5,000,448   1.00   0.95    4,305,408 pasos
+ppo_sb3_sin_turbulencia_s1         5,001,216   1.00   0.45    4,681,728 pasos
+Margen para que la ventana de 100 episodios sea toda a nivel 1.0: 216,000 pasos
+
+DECISION: PARAR (sb3 semilla 0 no termina en nivel 1.0: no se aplica la regla; se decide a mano antes de la tanda 1)

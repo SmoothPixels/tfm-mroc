@@ -1,0 +1,37 @@
+# TFM MROC - dependencias directas, con las versiones del entorno en que se
+# entrena, se evalua y pasa tests.verificar (Python 3.14.7, 24 sep 2026).
+# El entorno completo, con las transitivas, es requirements.lock.txt: es el que
+# instala setup.sh (scripts/instalar_lock.sh; a mano, REPRODUCIR.md). Este archivo
+# dice que usa el codigo directamente; cada pin coincide con el lock.
+#
+# Exige Python >= 3.12: numpy 2.5.3 y scipy 1.18.1 (Requires-Python de sus
+# metadatos). Hasta el 24 sep 2026 fijaba versiones anteriores (numpy 2.3.5,
+# scipy 1.16.3, pandas 2.3.3, requests 2.32.5, statsmodels 0.14.6) que no
+# eran las del experimento (VERIFICACION.md, "Entorno con el que se verifico").
+
+# Simulador de vuelo (unica version publicada, abril 2020, autor Eivind Bohn)
+pyfly-fixed-wing==0.1.2
+
+# RL. SB3 2.9.0 exige gymnasium >=0.29.1,<2.0 y torch >=2.8,<3.0.
+# torch en su version de CPU, del indice https://download.pytorch.org/whl/cpu:
+# el lock fija 2.14.0+cpu y el pin sin sufijo local lo admite (PEP 440,
+# "Version matching"). Desde PyPI, SB3 arrastraria la pila CUDA.
+stable-baselines3[extra]==2.9.0
+gymnasium==1.3.0
+torch==2.14.0
+
+# Dependencias cientificas (pyfly pide numpy>=1.16.4, scipy>=1.3.0).
+# matplotlib la importa mroc/figura_viento.py.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+
+# Analisis de METAR y estadistica de la comparativa
+pandas==3.0.5
+requests==2.34.2
+statsmodels==0.15.0
+
+# NOTA: gym-fixed-wing NO esta en PyPI. Se instala desde el clon local
+# con `pip install -e ./fixed-wing-gym --no-deps` (scripts/instalar_lock.sh).
+# El --no-deps es obligatorio: su install_requires arrastra `gym` clasico
+# y romperia gymnasium.

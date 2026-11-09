@@ -1,0 +1,28 @@
+commit f5d6b9658292ac1b65abe08efb61300af58b61d8
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+  ppo  sin_turbulencia      exito(todos)= 98.0%  n=100
+  ppo  generico_light       exito(todos)=100.0%  n=100
+  ppo  generico_moderate    exito(todos)= 99.0%  n=100
+  ppo  generico_severe      exito(todos)= 98.0%  n=100
+  ppo  mroc_tipico          exito(todos)= 98.0%  n=100
+  ppo  mroc_severo          exito(todos)=100.0%  n=100
+  ppo  mroc_extremo         exito(todos)=100.0%  n=100
+  ppo  control_densidad     exito(todos)=100.0%  n=100
+
+=== resumen (formato Tabla III de Bøhn et al.) ===
+               controlador         escenario  exito_roll_pct  exito_pitch_pct  exito_Va_pct  exito_todos_pct  control_variation_s-1
+ppo_prog_generico_light_s0  control_densidad           100.0            100.0         100.0            100.0                  0.642
+ppo_prog_generico_light_s0    generico_light           100.0            100.0         100.0            100.0                  0.689
+ppo_prog_generico_light_s0 generico_moderate           100.0            100.0          99.0             99.0                  1.164
+ppo_prog_generico_light_s0   generico_severe           100.0            100.0          98.0             98.0                  1.585
+ppo_prog_generico_light_s0      mroc_extremo           100.0            100.0         100.0            100.0                  0.933
+ppo_prog_generico_light_s0       mroc_severo           100.0            100.0         100.0            100.0                  0.591
+ppo_prog_generico_light_s0       mroc_tipico           100.0             99.0         100.0             98.0                  0.435
+ppo_prog_generico_light_s0   sin_turbulencia           100.0             99.0         100.0             98.0                  0.284

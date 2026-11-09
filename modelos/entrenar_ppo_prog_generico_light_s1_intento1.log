@@ -1,0 +1,181 @@
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+Entrenando ppo_prog_generico_light_s1: 5,000,000 pasos, 6 actores, semilla 1, perfil paper, curriculo progresivo
+      15360 pasos       35 s  exito=0.00  curriculo=0.25
+      30720 pasos       71 s  exito=0.00  curriculo=0.25
+      46080 pasos      107 s  exito=0.00  curriculo=0.25
+      61440 pasos      143 s  exito=0.00  curriculo=0.25
+      76800 pasos      180 s  exito=0.00  curriculo=0.25
+      92160 pasos      217 s  exito=0.00  curriculo=0.25
+     107520 pasos      254 s  exito=0.00  curriculo=0.25
+     122880 pasos      290 s  exito=0.00  curriculo=0.25
+     138240 pasos      327 s  exito=0.00  curriculo=0.25
+     153600 pasos      363 s  exito=0.00  curriculo=0.25
+     168960 pasos      400 s  exito=0.00  curriculo=0.25
+     184320 pasos      437 s  exito=0.01  curriculo=0.25
+     199680 pasos      474 s  exito=0.01  curriculo=0.25
+     215040 pasos      510 s  exito=0.01  curriculo=0.25
+     230400 pasos      547 s  exito=0.01  curriculo=0.25
+     245760 pasos      583 s  exito=0.01  curriculo=0.25
+     261120 pasos      619 s  exito=0.01  curriculo=0.25
+     276480 pasos      656 s  exito=0.01  curriculo=0.25
+     291840 pasos      689 s  exito=0.01  curriculo=0.25
+     307200 pasos      719 s  exito=0.02  curriculo=0.25
+     322560 pasos      751 s  exito=0.02  curriculo=0.25
+     337920 pasos      784 s  exito=0.06  curriculo=0.25
+     353280 pasos      820 s  exito=0.11  curriculo=0.25
+     368640 pasos      855 s  exito=0.13  curriculo=0.25
+     384000 pasos      891 s  exito=0.21  curriculo=0.25
+     399360 pasos      921 s  exito=0.29  curriculo=0.50
+     414720 pasos      953 s  exito=0.34  curriculo=0.50
+     430080 pasos      989 s  exito=0.38  curriculo=0.50
+     445440 pasos     1025 s  exito=0.45  curriculo=0.50
+     460800 pasos     1061 s  exito=0.50  curriculo=0.50
+     476160 pasos     1096 s  exito=0.57  curriculo=0.75
+     491520 pasos     1134 s  exito=0.62  curriculo=0.75
+     506880 pasos     1171 s  exito=0.64  curriculo=0.75
+     522240 pasos     1207 s  exito=0.69  curriculo=0.75
+     537600 pasos     1243 s  exito=0.69  curriculo=0.75
+     552960 pasos     1280 s  exito=0.66  curriculo=0.75
+     568320 pasos     1316 s  exito=0.70  curriculo=0.75
+     583680 pasos     1353 s  exito=0.67  curriculo=0.75
+     599040 pasos     1389 s  exito=0.67  curriculo=0.75
+     614400 pasos     1426 s  exito=0.68  curriculo=0.75
+     629760 pasos     1462 s  exito=0.69  curriculo=0.75
+     645120 pasos     1498 s  exito=0.70  curriculo=0.75
+     660480 pasos     1535 s  exito=0.73  curriculo=0.75
+     675840 pasos     1571 s  exito=0.74  curriculo=0.75
+     691200 pasos     1608 s  exito=0.76  curriculo=1.00
+     706560 pasos     1644 s  exito=0.81  curriculo=1.00
+     721920 pasos     1681 s  exito=0.82  curriculo=1.00
+     737280 pasos     1718 s  exito=0.83  curriculo=1.00
+     752640 pasos     1755 s  exito=0.87  curriculo=1.00
+     768000 pasos     1794 s  exito=0.83  curriculo=1.00
+     783360 pasos     1831 s  exito=0.84  curriculo=1.00
+     798720 pasos     1868 s  exito=0.83  curriculo=1.00
+     814080 pasos     1906 s  exito=0.81  curriculo=1.00
+     829440 pasos     1944 s  exito=0.79  curriculo=1.00
+     844800 pasos     1980 s  exito=0.78  curriculo=1.00
+     860160 pasos     2018 s  exito=0.77  curriculo=1.00
+     875520 pasos     2055 s  exito=0.74  curriculo=1.00
+     890880 pasos     2093 s  exito=0.71  curriculo=1.00
+     906240 pasos     2131 s  exito=0.70  curriculo=1.00
+     921600 pasos     2169 s  exito=0.70  curriculo=1.00
+     936960 pasos     2207 s  exito=0.71  curriculo=1.00
+     952320 pasos     2246 s  exito=0.70  curriculo=1.00
+     967680 pasos     2284 s  exito=0.74  curriculo=1.00
+     983040 pasos     2321 s  exito=0.75  curriculo=1.00
+     998400 pasos     2358 s  exito=0.75  curriculo=1.00
+    1013760 pasos     2397 s  exito=0.77  curriculo=1.00
+    1029120 pasos     2436 s  exito=0.78  curriculo=1.00
+    1044480 pasos     2474 s  exito=0.78  curriculo=1.00
+    1059840 pasos     2512 s  exito=0.78  curriculo=1.00
+    1075200 pasos     2551 s  exito=0.76  curriculo=1.00
+    1090560 pasos     2590 s  exito=0.75  curriculo=1.00
+    1105920 pasos     2630 s  exito=0.75  curriculo=1.00
+    1121280 pasos     2668 s  exito=0.74  curriculo=1.00
+    1136640 pasos     2707 s  exito=0.72  curriculo=1.00
+    1152000 pasos     2747 s  exito=0.71  curriculo=1.00
+    1167360 pasos     2786 s  exito=0.71  curriculo=1.00
+    1182720 pasos     2825 s  exito=0.72  curriculo=1.00
+    1198080 pasos     2864 s  exito=0.71  curriculo=1.00
+    1213440 pasos     2903 s  exito=0.72  curriculo=1.00
+    1228800 pasos     2943 s  exito=0.73  curriculo=1.00
+    1244160 pasos     2982 s  exito=0.73  curriculo=1.00
+    1259520 pasos     3022 s  exito=0.69  curriculo=1.00
+    1274880 pasos     3061 s  exito=0.72  curriculo=1.00
+    1290240 pasos     3100 s  exito=0.74  curriculo=1.00
+    1305600 pasos     3139 s  exito=0.74  curriculo=1.00
+    1320960 pasos     3179 s  exito=0.74  curriculo=1.00
+    1336320 pasos     3218 s  exito=0.77  curriculo=1.00
+    1351680 pasos     3257 s  exito=0.79  curriculo=1.00
+    1367040 pasos     3296 s  exito=0.79  curriculo=1.00
+    1382400 pasos     3336 s  exito=0.77  curriculo=1.00
+    1397760 pasos     3375 s  exito=0.79  curriculo=1.00
+    1413120 pasos     3415 s  exito=0.77  curriculo=1.00
+    1428480 pasos     3454 s  exito=0.78  curriculo=1.00
+    1443840 pasos     3494 s  exito=0.78  curriculo=1.00
+    1459200 pasos     3534 s  exito=0.80  curriculo=1.00
+    1474560 pasos     3574 s  exito=0.81  curriculo=1.00
+    1489920 pasos     3614 s  exito=0.81  curriculo=1.00
+    1505280 pasos     3653 s  exito=0.84  curriculo=1.00
+    1520640 pasos     3692 s  exito=0.86  curriculo=1.00
+    1536000 pasos     3733 s  exito=0.84  curriculo=1.00
+    1551360 pasos     3772 s  exito=0.84  curriculo=1.00
+    1566720 pasos     3813 s  exito=0.85  curriculo=1.00
+Process ForkServerProcess-3:
+Process ForkServerProcess-1:
+Process ForkServerProcess-2:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/vec_env/subproc_vec_env.py", line 33, in _worker
+    cmd, data = remote.recv()
+                ~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 260, in recv
+    buf = self._recv_bytes()
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 451, in _recv_bytes
+    buf = self._recv(4)
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 416, in _recv
+    chunk = read(handle, to_read)
+ConnectionResetError: [Errno 104] Connection reset by peer
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/vec_env/subproc_vec_env.py", line 33, in _worker
+    cmd, data = remote.recv()
+                ~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 260, in recv
+    buf = self._recv_bytes()
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 451, in _recv_bytes
+    buf = self._recv(4)
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 416, in _recv
+    chunk = read(handle, to_read)
+ConnectionResetError: [Errno 104] Connection reset by peer
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/.venv/lib/python3.14/site-packages/stable_baselines3/common/vec_env/subproc_vec_env.py", line 33, in _worker
+    cmd, data = remote.recv()
+                ~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 260, in recv
+    buf = self._recv_bytes()
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 451, in _recv_bytes
+    buf = self._recv(4)
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 416, in _recv
+    chunk = read(handle, to_read)
+ConnectionResetError: [Errno 104] Connection reset by peer

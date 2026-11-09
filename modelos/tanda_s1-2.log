@@ -1,0 +1,85 @@
+nohup: ignoring input
+Commit: 3fdcd06 (archivos congelados de f5d6b96)
+=== 2026-09-27 01:34:39 inicio ppo_sin_turbulencia_s1 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_generico_light_s1 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_mroc_severo_s1 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_prog_sin_turbulencia_s1 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_prog_generico_light_s1 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_prog_mroc_severo_s1 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_sin_turbulencia_s2 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_generico_light_s2 (intento 1) ===
+=== 2026-09-27 01:34:39 inicio ppo_mroc_severo_s2 (intento 1) ===
+scripts/lote_reentrenamiento.sh: line 46: 13046 Killed                     PYTHONUNBUFFERED=1 .venv/bin/python -m mroc.entrenar_ppo --escenario "$dominio" --pasos "$PASOS" --perfil paper --curriculo "$regla" --semilla "$semilla" --nombre "$N" > "modelos/entrenar_$N.log" 2>&1
+=== 2026-09-27 02:38:24 fin ppo_prog_generico_light_s1 (exit 137) ===
+=== 2026-09-27 02:38:24 inicio ppo_prog_generico_light_s1 (intento 2) ===
+=== 2026-09-27 05:08:20 fin ppo_sin_turbulencia_s2 (exit 0) ===
+=== 2026-09-27 05:08:20 inicio ppo_prog_sin_turbulencia_s2 (intento 1) ===
+=== 2026-09-27 05:11:02 fin ppo_prog_sin_turbulencia_s1 (exit 0) ===
+=== 2026-09-27 05:11:02 inicio ppo_prog_generico_light_s2 (intento 1) ===
+=== 2026-09-27 05:11:14 fin ppo_sin_turbulencia_s1 (exit 0) ===
+=== 2026-09-27 05:11:14 inicio ppo_prog_mroc_severo_s2 (intento 1) ===
+=== 2026-09-27 05:14:07 fin ppo_generico_light_s1 (exit 0) ===
+=== 2026-09-27 05:14:09 fin ppo_mroc_severo_s2 (exit 0) ===
+=== 2026-09-27 05:14:32 fin ppo_prog_mroc_severo_s1 (exit 0) ===
+=== 2026-09-27 05:14:37 fin ppo_mroc_severo_s1 (exit 0) ===
+=== 2026-09-27 05:14:50 fin ppo_generico_light_s2 (exit 0) ===
+=== 2026-09-27 05:54:18 fin ppo_prog_generico_light_s1 (exit 0) ===
+=== 2026-09-27 07:13:10 fin ppo_prog_sin_turbulencia_s2 (exit 0) ===
+=== 2026-09-27 07:15:21 fin ppo_prog_generico_light_s2 (exit 0) ===
+=== 2026-09-27 07:16:01 fin ppo_prog_mroc_severo_s2 (exit 0) ===
+=== ENTRENAMIENTO DE LA TANDA COMPLETO (semillas 1 2) 2026-09-27 07:16:01 ===
+Evaluacion con el commit 3fdcd06
+=== pid ya evaluado, se omite ===
+=== 2026-09-27 07:16:01 evaluando ppo_sin_turbulencia_s1 ===
+=== 2026-09-27 07:16:01 evaluando ppo_generico_light_s1 ===
+=== 2026-09-27 07:16:01 evaluando ppo_mroc_severo_s1 ===
+=== 2026-09-27 07:16:01 evaluando ppo_prog_sin_turbulencia_s1 ===
+=== 2026-09-27 07:16:01 evaluando ppo_prog_generico_light_s1 ===
+=== 2026-09-27 07:16:01 evaluando ppo_prog_mroc_severo_s1 ===
+=== 2026-09-27 07:16:01 evaluando ppo_sin_turbulencia_s2 ===
+=== 2026-09-27 07:16:01 evaluando ppo_generico_light_s2 ===
+=== 2026-09-27 07:16:01 evaluando ppo_mroc_severo_s2 ===
+=== 2026-09-27 07:16:01 evaluando ppo_prog_sin_turbulencia_s2 ===
+=== 2026-09-27 07:16:01 evaluando ppo_prog_generico_light_s2 ===
+=== 2026-09-27 07:16:01 evaluando ppo_prog_mroc_severo_s2 ===
+=== 2026-09-27 07:33:34 fin ppo_prog_generico_light_s1 (exit 0) ===
+=== 2026-09-27 07:33:45 fin ppo_prog_generico_light_s2 (exit 0) ===
+=== 2026-09-27 07:33:48 fin ppo_prog_mroc_severo_s1 (exit 0) ===
+=== 2026-09-27 07:39:02 fin ppo_generico_light_s2 (exit 0) ===
+=== 2026-09-27 07:41:19 fin ppo_mroc_severo_s1 (exit 0) ===
+=== 2026-09-27 07:42:11 fin ppo_prog_sin_turbulencia_s2 (exit 0) ===
+=== 2026-09-27 07:43:11 fin ppo_generico_light_s1 (exit 0) ===
+=== 2026-09-27 07:43:29 fin ppo_mroc_severo_s2 (exit 0) ===
+=== 2026-09-27 07:44:14 fin ppo_sin_turbulencia_s1 (exit 0) ===
+=== 2026-09-27 07:47:40 fin ppo_prog_mroc_severo_s2 (exit 0) ===
+=== 2026-09-27 07:52:36 fin ppo_prog_sin_turbulencia_s1 (exit 0) ===
+=== 2026-09-27 07:53:15 fin ppo_sin_turbulencia_s2 (exit 0) ===
+=== EVALUACION DE LA TANDA COMPLETA (semillas 1 2) 2026-09-27 07:53:15 ===
+=== TANDA COMPLETA (semillas 1 2) 2026-09-27 07:53:15 ===
+Evaluacion con los casos de los autores, commit 3fdcd06
+=== pid ya evaluado, se omite ===
+=== 2026-09-27 07:53:15 evaluando ppo_sin_turbulencia_s1 ===
+=== 2026-09-27 07:53:15 evaluando ppo_generico_light_s1 ===
+=== 2026-09-27 07:53:15 evaluando ppo_mroc_severo_s1 ===
+=== 2026-09-27 07:53:15 evaluando ppo_prog_sin_turbulencia_s1 ===
+=== 2026-09-27 07:53:15 evaluando ppo_prog_generico_light_s1 ===
+=== 2026-09-27 07:53:15 evaluando ppo_prog_mroc_severo_s1 ===
+=== 2026-09-27 07:53:15 evaluando ppo_sin_turbulencia_s2 ===
+=== 2026-09-27 07:53:15 evaluando ppo_generico_light_s2 ===
+=== 2026-09-27 07:53:15 evaluando ppo_mroc_severo_s2 ===
+=== 2026-09-27 07:53:15 evaluando ppo_prog_sin_turbulencia_s2 ===
+=== 2026-09-27 07:53:15 evaluando ppo_prog_generico_light_s2 ===
+=== 2026-09-27 07:53:15 evaluando ppo_prog_mroc_severo_s2 ===
+=== 2026-09-27 08:01:56 fin ppo_prog_generico_light_s2 (exit 0) ===
+=== 2026-09-27 08:02:16 fin ppo_prog_mroc_severo_s1 (exit 0) ===
+=== 2026-09-27 08:03:25 fin ppo_mroc_severo_s2 (exit 0) ===
+=== 2026-09-27 08:03:28 fin ppo_prog_generico_light_s1 (exit 0) ===
+=== 2026-09-27 08:04:30 fin ppo_prog_sin_turbulencia_s2 (exit 0) ===
+=== 2026-09-27 08:04:56 fin ppo_generico_light_s1 (exit 0) ===
+=== 2026-09-27 08:05:04 fin ppo_mroc_severo_s1 (exit 0) ===
+=== 2026-09-27 08:06:00 fin ppo_sin_turbulencia_s1 (exit 0) ===
+=== 2026-09-27 08:06:01 fin ppo_generico_light_s2 (exit 0) ===
+=== 2026-09-27 08:06:04 fin ppo_prog_mroc_severo_s2 (exit 0) ===
+=== 2026-09-27 08:09:33 fin ppo_prog_sin_turbulencia_s1 (exit 0) ===
+=== 2026-09-27 08:11:15 fin ppo_sin_turbulencia_s2 (exit 0) ===
+=== EVALUACION CON LOS CASOS DE LOS AUTORES COMPLETA (semillas 1 2) 2026-09-27 08:11:15 ===

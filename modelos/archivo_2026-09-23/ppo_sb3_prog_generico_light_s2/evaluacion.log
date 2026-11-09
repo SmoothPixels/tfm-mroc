@@ -1,0 +1,25 @@
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+  ppo  sin_turbulencia      exito(todos)= 61.0%  n=100
+  ppo  generico_light       exito(todos)= 66.0%  n=100
+  ppo  generico_moderate    exito(todos)= 64.0%  n=100
+  ppo  mroc_tipico          exito(todos)= 61.0%  n=100
+  ppo  mroc_severo          exito(todos)= 67.0%  n=100
+  ppo  mroc_extremo         exito(todos)= 66.0%  n=100
+  ppo  control_densidad     exito(todos)= 67.0%  n=100
+
+=== resumen (formato Tabla III de Bøhn et al.) ===
+                   controlador         escenario  exito_roll_pct  exito_pitch_pct  exito_Va_pct  exito_todos_pct  control_variation_s-1
+ppo_sb3_prog_generico_light_s2  control_densidad            86.0            100.0          81.0             67.0                  0.329
+ppo_sb3_prog_generico_light_s2    generico_light            84.0            100.0          80.0             66.0                  0.337
+ppo_sb3_prog_generico_light_s2 generico_moderate            88.0            100.0          85.0             64.0                  0.588
+ppo_sb3_prog_generico_light_s2      mroc_extremo            92.0            100.0          83.0             66.0                  0.489
+ppo_sb3_prog_generico_light_s2       mroc_severo            85.0            100.0          84.0             67.0                  0.300
+ppo_sb3_prog_generico_light_s2       mroc_tipico            83.0            100.0          80.0             61.0                  0.216
+ppo_sb3_prog_generico_light_s2   sin_turbulencia            83.0            100.0          80.0             61.0                  0.119

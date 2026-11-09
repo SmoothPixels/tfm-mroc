@@ -1,0 +1,9 @@
+controlador,escenario,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+ppo_sin_turbulencia_s2,control_densidad,100,76.0,92.0,100.0,64.0,0.456,3.142,27.634,0.457,2.518,48.272,1.251,2.234,44.026,0.532
+ppo_sin_turbulencia_s2,generico_light,100,77.0,88.0,100.0,63.0,0.449,2.713,27.156,0.445,2.666,45.539,1.163,2.163,37.568,0.569
+ppo_sin_turbulencia_s2,generico_moderate,100,79.0,89.0,100.0,67.0,0.449,3.059,28.525,0.467,2.701,45.705,1.152,2.192,45.167,0.899
+ppo_sin_turbulencia_s2,generico_severe,100,87.0,92.0,100.0,68.0,0.445,3.426,36.405,0.485,3.189,51.085,1.121,2.66,59.848,1.217
+ppo_sin_turbulencia_s2,mroc_extremo,100,78.0,93.0,100.0,68.0,0.453,3.118,29.267,0.469,2.816,47.596,1.253,2.305,46.163,0.722
+ppo_sin_turbulencia_s2,mroc_severo,100,76.0,92.0,100.0,64.0,0.455,3.13,28.156,0.457,2.514,48.209,1.276,2.261,45.155,0.499
+ppo_sin_turbulencia_s2,mroc_tipico,100,73.0,93.0,100.0,57.0,0.452,2.713,28.383,0.441,2.454,51.556,1.052,2.217,48.127,0.404
+ppo_sin_turbulencia_s2,sin_turbulencia,100,72.0,89.0,100.0,56.0,0.457,2.451,25.62,0.434,2.409,49.154,0.863,2.032,36.096,0.33

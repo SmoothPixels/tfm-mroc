@@ -1,0 +1,10 @@
+{
+  "commit_fixed_wing_gym": "877e4ba",
+  "entornos_c_eval": 6,
+  "rho": 1.225,
+  "conjuntos": {
+    "light": "d03e8531e37715a3742359a957fd054843b6a56daf3ed2ab2613a3d0d5563e64",
+    "moderate": "00ac9420556fd1ac8fa7488f2f74d500e0d24f22c907ea441aaf52f3c346c895",
+    "severe": "d3dd2e09ef7749b263403a41aedf940004aedf6991937a0acffa3e70ae266860"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "nombre": "generico_moderate",
+  "descripcion": "preset moderate del paquete original; viento medio 15 m/s",
+  "w20_knots": 30.0,
+  "viento_medio_mps": 15.0,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.225,
+    "wind_magnitude_min": 15.0,
+    "wind_magnitude_max": 15.0
+  },
+  "notas": "Densidad estandar al nivel del mar, como el paper original."
+}

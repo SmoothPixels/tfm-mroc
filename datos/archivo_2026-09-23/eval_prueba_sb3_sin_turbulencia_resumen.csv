@@ -1,0 +1,3 @@
+controlador,escenario,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+prueba_sb3_sin_turbulencia,generico_light,100,100.0,98.0,98.0,98.0,1.032,2.233,17.927,0.868,2.566,21.185,1.815,3.698,40.804,0.341
+prueba_sb3_sin_turbulencia,sin_turbulencia,100,100.0,97.0,98.0,95.0,0.97,1.978,15.763,0.854,2.307,19.608,1.547,3.393,29.631,0.129

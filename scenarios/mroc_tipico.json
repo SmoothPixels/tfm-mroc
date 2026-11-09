@@ -1,0 +1,13 @@
+{
+  "nombre": "mroc_tipico",
+  "descripcion": "media del viento sostenido valido 2012-2025, sin calmas ni VRB (8.2 kt superficie)",
+  "w20_knots": 7.5,
+  "viento_medio_mps": 4.22,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.0502,
+    "wind_magnitude_min": 4.22,
+    "wind_magnitude_max": 4.22
+  },
+  "notas": "Densidad del MROC (elevacion 929 m, temperaturas del Valle Central)."
+}

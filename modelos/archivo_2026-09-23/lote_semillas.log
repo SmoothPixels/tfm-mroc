@@ -1,0 +1,51 @@
+=== 22:56:45 inicio ppo_sb3_sin_turbulencia_s1 ===
+Entrenando ppo_sb3_sin_turbulencia_s1: 2,000,000 pasos, 6 actores, semilla 1, perfil sb3
+     245760 pasos      185 s  exito=0.01  curriculo=0.25
+     491520 pasos      379 s  exito=0.37  curriculo=0.52
+     737280 pasos      580 s  exito=0.50  curriculo=1.00
+     983040 pasos      784 s  exito=0.03  curriculo=1.00
+    1228800 pasos      990 s  exito=0.09  curriculo=1.00
+    1474560 pasos     1195 s  exito=0.13  curriculo=1.00
+    1720320 pasos     1402 s  exito=0.32  curriculo=1.00
+    1966080 pasos     1606 s  exito=0.35  curriculo=1.00
+
+Listo en 27.3 min (1,220 pasos/s). Total 2,002,944 pasos. Nivel de curriculo final: 1.00. Guardado en modelos/ppo_sb3_sin_turbulencia_s1/
+=== 23:24:08 fin ppo_sb3_sin_turbulencia_s1 (exit 0) ===
+=== 23:24:08 inicio ppo_sb3_generico_light_s1 ===
+Entrenando ppo_sb3_generico_light_s1: 2,000,000 pasos, 6 actores, semilla 1, perfil sb3
+     245760 pasos      220 s  exito=0.01  curriculo=0.25
+     491520 pasos      449 s  exito=0.35  curriculo=0.60
+     737280 pasos      684 s  exito=0.47  curriculo=0.60
+     983040 pasos      926 s  exito=0.38  curriculo=1.00
+    1228800 pasos     1174 s  exito=0.27  curriculo=1.00
+    1474560 pasos     1419 s  exito=0.24  curriculo=1.00
+    1720320 pasos     1662 s  exito=0.26  curriculo=1.00
+    1966080 pasos     1900 s  exito=0.25  curriculo=1.00
+
+Listo en 32.2 min (1,035 pasos/s). Total 2,002,944 pasos. Nivel de curriculo final: 1.00. Guardado en modelos/ppo_sb3_generico_light_s1/
+=== 23:56:25 fin ppo_sb3_generico_light_s1 (exit 0) ===
+=== 23:56:25 inicio ppo_sb3_mroc_severo_s1 ===
+Entrenando ppo_sb3_mroc_severo_s1: 2,000,000 pasos, 6 actores, semilla 1, perfil sb3
+     245760 pasos      219 s  exito=0.00  curriculo=0.25
+     491520 pasos      444 s  exito=0.68  curriculo=0.56
+     737280 pasos      678 s  exito=0.53  curriculo=0.56
+     983040 pasos      917 s  exito=0.26  curriculo=1.00
+    1228800 pasos     1164 s  exito=0.01  curriculo=1.00
+    1474560 pasos     1412 s  exito=0.04  curriculo=1.00
+    1720320 pasos     1674 s  exito=0.03  curriculo=1.00
+    1966080 pasos     1921 s  exito=0.02  curriculo=1.00
+
+Listo en 32.6 min (1,023 pasos/s). Total 2,002,944 pasos. Nivel de curriculo final: 1.00. Guardado en modelos/ppo_sb3_mroc_severo_s1/
+=== 00:29:03 fin ppo_sb3_mroc_severo_s1 (exit 0) ===
+=== 00:29:03 inicio ppo_sb3_sin_turbulencia_s2 ===
+Entrenando ppo_sb3_sin_turbulencia_s2: 2,000,000 pasos, 6 actores, semilla 2, perfil sb3
+     245760 pasos      213 s  exito=0.04  curriculo=0.25
+     491520 pasos      425 s  exito=0.34  curriculo=0.68
+     737280 pasos      784 s  exito=0.48  curriculo=0.68
+     983040 pasos     1176 s  exito=0.55  curriculo=1.00
+    1228800 pasos     1570 s  exito=0.24  curriculo=1.00
+    1474560 pasos     1965 s  exito=0.60  curriculo=1.00
+    1720320 pasos     2361 s  exito=0.70  curriculo=1.00
+    1966080 pasos     2756 s  exito=0.77  curriculo=1.00
+
+Listo en 47.0 min (710 pasos/s). Total 2,002,944 pasos. Nivel de curriculo final: 1.00. Guardado en modelos/ppo_sb3_sin_turbulencia_s2/

@@ -1,0 +1,4 @@
+controlador,condicion,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+ppo_prog_generico_light_s1,light,100,100.0,95.0,100.0,95.0,0.724,1.744,8.958,0.323,2.164,35.954,1.079,2.267,33.301,0.59
+ppo_prog_generico_light_s1,moderate,100,100.0,96.0,100.0,94.0,0.574,2.631,39.712,0.636,3.318,69.127,0.912,3.583,82.06,0.87
+ppo_prog_generico_light_s1,severe,100,96.0,95.0,95.0,95.0,0.432,3.285,97.273,0.865,4.474,111.289,1.032,5.241,167.864,1.176

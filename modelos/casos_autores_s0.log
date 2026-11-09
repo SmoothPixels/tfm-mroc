@@ -1,0 +1,15 @@
+Evaluacion con los casos de los autores, commit f5d6b96
+=== pid ya evaluado, se omite ===
+=== 2026-09-26 15:11:49 evaluando ppo_sin_turbulencia_s0 ===
+=== 2026-09-26 15:11:50 evaluando ppo_generico_light_s0 ===
+=== 2026-09-26 15:11:50 evaluando ppo_mroc_severo_s0 ===
+=== 2026-09-26 15:11:50 evaluando ppo_prog_sin_turbulencia_s0 ===
+=== 2026-09-26 15:11:50 evaluando ppo_prog_generico_light_s0 ===
+=== 2026-09-26 15:11:50 evaluando ppo_prog_mroc_severo_s0 ===
+=== 2026-09-26 15:19:23 fin ppo_generico_light_s0 (exit 0) ===
+=== 2026-09-26 15:20:31 fin ppo_sin_turbulencia_s0 (exit 0) ===
+=== 2026-09-26 15:21:36 fin ppo_prog_generico_light_s0 (exit 0) ===
+=== 2026-09-26 15:21:48 fin ppo_mroc_severo_s0 (exit 0) ===
+=== 2026-09-26 15:22:06 fin ppo_prog_sin_turbulencia_s0 (exit 0) ===
+=== 2026-09-26 15:23:10 fin ppo_prog_mroc_severo_s0 (exit 0) ===
+=== EVALUACION CON LOS CASOS DE LOS AUTORES COMPLETA (semillas 0) 2026-09-26 15:23:10 ===

@@ -1,0 +1,13 @@
+{
+  "nombre": "generico_light",
+  "descripcion": "preset light del paquete original; viento medio 7 m/s",
+  "w20_knots": 15.0,
+  "viento_medio_mps": 7.0,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.225,
+    "wind_magnitude_min": 7.0,
+    "wind_magnitude_max": 7.0
+  },
+  "notas": "Densidad estandar al nivel del mar, como el paper original."
+}

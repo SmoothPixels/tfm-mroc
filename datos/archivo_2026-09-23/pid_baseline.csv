@@ -1,0 +1,7 @@
+escenario,n,mse_actitud_deg2,mse_roll_deg2,mse_pitch_deg2,variacion_total_elevador_deg,variacion_total_aleron_deg,tasa_convergencia
+control_densidad,20,359.127,304.04,55.087,145.6,340.699,0.9
+generico_light,20,326.072,283.741,42.331,133.161,364.146,0.9
+generico_moderate,20,330.865,293.798,37.067,212.113,701.524,0.85
+mroc_extremo,20,388.424,323.192,65.232,193.059,562.655,0.85
+mroc_severo,20,358.611,303.228,55.383,139.268,314.989,0.9
+mroc_tipico,20,358.705,299.832,58.873,112.274,196.903,0.9

@@ -1,0 +1,13 @@
+{
+  "nombre": "generico_severe",
+  "descripcion": "preset severe del paquete original; viento medio 23 m/s; solo descriptivo, fuera de F1-F4 (REFERENCIAS_PROTOCOLO.md 9, punto 14)",
+  "w20_knots": 45.0,
+  "viento_medio_mps": 23.0,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.225,
+    "wind_magnitude_min": 23.0,
+    "wind_magnitude_max": 23.0
+  },
+  "notas": "Densidad estandar al nivel del mar, como el paper original."
+}

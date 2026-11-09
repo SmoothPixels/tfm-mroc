@@ -1,0 +1,25 @@
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:231: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+<repo>/.venv/lib/python3.14/site-packages/gymnasium/spaces/box.py:297: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+  ppo  sin_turbulencia      exito(todos)= 15.0%  n=100
+  ppo  generico_light       exito(todos)= 15.0%  n=100
+  ppo  generico_moderate    exito(todos)= 16.0%  n=100
+  ppo  mroc_tipico          exito(todos)= 15.0%  n=100
+  ppo  mroc_severo          exito(todos)= 17.0%  n=100
+  ppo  mroc_extremo         exito(todos)= 17.0%  n=100
+  ppo  control_densidad     exito(todos)= 17.0%  n=100
+
+=== resumen (formato Tabla III de Bøhn et al.) ===
+           controlador         escenario  exito_roll_pct  exito_pitch_pct  exito_Va_pct  exito_todos_pct  control_variation_s-1
+ppo_sb3_mroc_severo_s1  control_densidad            58.0             68.0          53.0             17.0                  0.608
+ppo_sb3_mroc_severo_s1    generico_light            58.0             69.0          51.0             15.0                  0.648
+ppo_sb3_mroc_severo_s1 generico_moderate            59.0             74.0          66.0             16.0                  0.963
+ppo_sb3_mroc_severo_s1      mroc_extremo            61.0             72.0          58.0             17.0                  0.821
+ppo_sb3_mroc_severo_s1       mroc_severo            58.0             70.0          51.0             17.0                  0.574
+ppo_sb3_mroc_severo_s1       mroc_tipico            57.0             68.0          45.0             15.0                  0.475
+ppo_sb3_mroc_severo_s1   sin_turbulencia            57.0             68.0          48.0             15.0                  0.390

@@ -1,0 +1,45 @@
+Commit: 70fff9c (archivos congelados de f5d6b96)
+=== 2026-09-28 23:45:23 inicio ppo_sin_turbulencia_s9 (intento 1) ===
+=== 2026-09-28 23:45:23 inicio ppo_generico_light_s9 (intento 1) ===
+=== 2026-09-28 23:45:23 inicio ppo_mroc_severo_s9 (intento 1) ===
+=== 2026-09-28 23:45:23 inicio ppo_prog_sin_turbulencia_s9 (intento 1) ===
+=== 2026-09-28 23:45:23 inicio ppo_prog_generico_light_s9 (intento 1) ===
+=== 2026-09-28 23:45:23 inicio ppo_prog_mroc_severo_s9 (intento 1) ===
+=== 2026-09-29 02:20:31 fin ppo_sin_turbulencia_s9 (exit 0) ===
+=== 2026-09-29 02:22:00 fin ppo_prog_sin_turbulencia_s9 (exit 0) ===
+=== 2026-09-29 02:24:59 fin ppo_prog_generico_light_s9 (exit 0) ===
+=== 2026-09-29 02:25:10 fin ppo_prog_mroc_severo_s9 (exit 0) ===
+=== 2026-09-29 02:25:14 fin ppo_mroc_severo_s9 (exit 0) ===
+=== 2026-09-29 02:25:23 fin ppo_generico_light_s9 (exit 0) ===
+=== ENTRENAMIENTO DE LA TANDA COMPLETO (semillas 9) 2026-09-29 02:25:23 ===
+Evaluacion con el commit 70fff9c
+=== pid ya evaluado, se omite ===
+=== 2026-09-29 02:25:23 evaluando ppo_sin_turbulencia_s9 ===
+=== 2026-09-29 02:25:23 evaluando ppo_generico_light_s9 ===
+=== 2026-09-29 02:25:23 evaluando ppo_mroc_severo_s9 ===
+=== 2026-09-29 02:25:23 evaluando ppo_prog_sin_turbulencia_s9 ===
+=== 2026-09-29 02:25:23 evaluando ppo_prog_generico_light_s9 ===
+=== 2026-09-29 02:25:23 evaluando ppo_prog_mroc_severo_s9 ===
+=== 2026-09-29 02:36:04 fin ppo_mroc_severo_s9 (exit 0) ===
+=== 2026-09-29 02:37:52 fin ppo_prog_generico_light_s9 (exit 0) ===
+=== 2026-09-29 02:40:05 fin ppo_generico_light_s9 (exit 0) ===
+=== 2026-09-29 02:44:18 fin ppo_sin_turbulencia_s9 (exit 0) ===
+=== 2026-09-29 02:47:45 fin ppo_prog_mroc_severo_s9 (exit 0) ===
+=== 2026-09-29 02:49:08 fin ppo_prog_sin_turbulencia_s9 (exit 0) ===
+=== EVALUACION DE LA TANDA COMPLETA (semillas 9) 2026-09-29 02:49:08 ===
+=== TANDA COMPLETA (semillas 9) 2026-09-29 02:49:08 ===
+Evaluacion con los casos de los autores, commit 70fff9c
+=== pid ya evaluado, se omite ===
+=== 2026-09-29 02:49:08 evaluando ppo_sin_turbulencia_s9 ===
+=== 2026-09-29 02:49:08 evaluando ppo_generico_light_s9 ===
+=== 2026-09-29 02:49:08 evaluando ppo_mroc_severo_s9 ===
+=== 2026-09-29 02:49:08 evaluando ppo_prog_sin_turbulencia_s9 ===
+=== 2026-09-29 02:49:08 evaluando ppo_prog_generico_light_s9 ===
+=== 2026-09-29 02:49:08 evaluando ppo_prog_mroc_severo_s9 ===
+=== 2026-09-29 02:55:01 fin ppo_mroc_severo_s9 (exit 0) ===
+=== 2026-09-29 02:56:14 fin ppo_prog_generico_light_s9 (exit 0) ===
+=== 2026-09-29 02:56:33 fin ppo_generico_light_s9 (exit 0) ===
+=== 2026-09-29 02:57:31 fin ppo_sin_turbulencia_s9 (exit 0) ===
+=== 2026-09-29 02:58:27 fin ppo_prog_mroc_severo_s9 (exit 0) ===
+=== 2026-09-29 02:59:25 fin ppo_prog_sin_turbulencia_s9 (exit 0) ===
+=== EVALUACION CON LOS CASOS DE LOS AUTORES COMPLETA (semillas 9) 2026-09-29 02:59:25 ===

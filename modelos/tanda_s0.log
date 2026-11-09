@@ -1,0 +1,32 @@
+nohup: ignoring input
+Commit: f5d6b96 (archivos congelados de f5d6b96)
+=== 2026-09-26 12:02:20 inicio ppo_sin_turbulencia_s0 (intento 1) ===
+=== 2026-09-26 12:02:21 inicio ppo_generico_light_s0 (intento 1) ===
+=== 2026-09-26 12:02:21 inicio ppo_mroc_severo_s0 (intento 1) ===
+=== 2026-09-26 12:02:21 inicio ppo_prog_sin_turbulencia_s0 (intento 1) ===
+=== 2026-09-26 12:02:21 inicio ppo_prog_generico_light_s0 (intento 1) ===
+=== 2026-09-26 12:02:21 inicio ppo_prog_mroc_severo_s0 (intento 1) ===
+=== 2026-09-26 14:39:04 fin ppo_prog_sin_turbulencia_s0 (exit 0) ===
+=== 2026-09-26 14:40:02 fin ppo_sin_turbulencia_s0 (exit 0) ===
+=== 2026-09-26 14:43:18 fin ppo_prog_generico_light_s0 (exit 0) ===
+=== 2026-09-26 14:43:25 fin ppo_generico_light_s0 (exit 0) ===
+=== 2026-09-26 14:43:31 fin ppo_prog_mroc_severo_s0 (exit 0) ===
+=== 2026-09-26 14:43:40 fin ppo_mroc_severo_s0 (exit 0) ===
+=== ENTRENAMIENTO DE LA TANDA COMPLETO (semillas 0) 2026-09-26 14:43:40 ===
+Evaluacion con el commit f5d6b96
+=== 2026-09-26 14:43:40 evaluando pid ===
+=== 2026-09-26 14:43:40 evaluando ppo_sin_turbulencia_s0 ===
+=== 2026-09-26 14:43:40 evaluando ppo_generico_light_s0 ===
+=== 2026-09-26 14:43:40 evaluando ppo_mroc_severo_s0 ===
+=== 2026-09-26 14:43:40 evaluando ppo_prog_sin_turbulencia_s0 ===
+=== 2026-09-26 14:43:40 evaluando ppo_prog_generico_light_s0 ===
+=== 2026-09-26 14:43:40 evaluando ppo_prog_mroc_severo_s0 ===
+=== 2026-09-26 14:54:44 fin pid (exit 0) ===
+=== 2026-09-26 15:00:41 fin ppo_prog_generico_light_s0 (exit 0) ===
+=== 2026-09-26 15:01:28 fin ppo_sin_turbulencia_s0 (exit 0) ===
+=== 2026-09-26 15:03:55 fin ppo_generico_light_s0 (exit 0) ===
+=== 2026-09-26 15:05:14 fin ppo_prog_sin_turbulencia_s0 (exit 0) ===
+=== 2026-09-26 15:08:20 fin ppo_mroc_severo_s0 (exit 0) ===
+=== 2026-09-26 15:11:21 fin ppo_prog_mroc_severo_s0 (exit 0) ===
+=== EVALUACION DE LA TANDA COMPLETA (semillas 0) 2026-09-26 15:11:21 ===
+=== TANDA COMPLETA (semillas 0) 2026-09-26 15:11:21 ===

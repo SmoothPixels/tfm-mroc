@@ -1,0 +1,13 @@
+{
+  "nombre": "control_densidad",
+  "descripcion": "viento del preset light del paper pero densidad del MROC; aisla el efecto de la densidad",
+  "w20_knots": 15.0,
+  "viento_medio_mps": 7.0,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.0502,
+    "wind_magnitude_min": 7.0,
+    "wind_magnitude_max": 7.0
+  },
+  "notas": "Celda de control, no forma parte de la matriz de dominios de entrenamiento."
+}

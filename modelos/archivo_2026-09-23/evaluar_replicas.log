@@ -1,0 +1,13 @@
+23:25 evaluando ppo_sb3_sin_turbulencia_s1
+23:55 fin evaluacion ppo_sb3_sin_turbulencia_s1 (exit 0)
+23:57 evaluando ppo_sb3_generico_light_s1
+00:28 fin evaluacion ppo_sb3_generico_light_s1 (exit 0)
+00:29 evaluando ppo_sb3_mroc_severo_s1
+01:16 evaluando ppo_sb3_sin_turbulencia_s2
+01:16 fin evaluacion ppo_sb3_mroc_severo_s1 (exit 0)
+01:30 evaluando ppo_sb3_generico_light_s2
+01:30 evaluando ppo_sb3_mroc_severo_s2
+01:35 fin evaluacion ppo_sb3_sin_turbulencia_s2 (exit 0)
+01:54 fin evaluacion ppo_sb3_generico_light_s2 (exit 0)
+01:57 fin evaluacion ppo_sb3_mroc_severo_s2 (exit 0)
+=== EVAL_SEMILLAS FIN 01:58 ===

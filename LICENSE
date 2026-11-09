@@ -1,0 +1,22 @@
+Copyright (c) 2026 Jean Alvarado. Todos los derechos reservados.
+
+Este repositorio contiene el codigo, los datos derivados y la documentacion
+de un Trabajo de Fin de Master (TFM). Salvo lo indicado explicitamente en
+README.md respecto de dependencias de terceros (que conservan sus propias
+licencias), no se concede ningun permiso de uso, copia, modificacion,
+distribucion o creacion de obras derivadas de este material sin autorizacion
+expresa y por escrito del autor.
+
+Se permite consultar, clonar y ejecutar este repositorio con fines de
+evaluacion academica y de verificacion de los resultados del TFM, sin
+redistribucion.
+
+Este aviso no se aplica a las dependencias de terceros que este proyecto
+instala o referencia (por ejemplo pyfly-fixed-wing, gym-fixed-wing,
+stable-baselines3 y demas paquetes de requirements.txt), que se rigen por
+sus propias licencias tal como se documenta en README.md, ni a los
+fragmentos de codigo y archivos de terceros incluidos en el repositorio
+(copias de PPO.train de Stable-Baselines3 en mroc/critico_ppo2.py y de
+DrydenGustModel.simulate de PyFly en mroc/dryden_mroc.py, y la configuracion
+y los casos de prueba de fixed-wing-gym en config/ y datos/, todos con
+licencia MIT), descritos con su licencia en THIRD_PARTY_NOTICES.md.

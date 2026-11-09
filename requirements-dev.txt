@@ -1,0 +1,11 @@
+# Herramientas de calidad del codigo, fuera del entorno del experimento
+# (requirements.lock.txt no cambia). Configuracion y uso en pyproject.toml:
+#     python -m venv .venv-dev && .venv-dev/bin/pip install -r requirements-dev.txt
+ruff==0.16.8
+interrogate==1.7.0
+# Dependencias de interrogate, fijadas para que el entorno se reproduzca.
+attrs==26.1.0
+click==8.5.0
+colorama==0.4.6
+py==1.11.0
+tabulate==0.10.0
