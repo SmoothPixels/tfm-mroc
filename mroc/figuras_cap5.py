@@ -143,7 +143,7 @@ def tablas(datos, salida):
     leyenda = ("SP, TL y M: entrenados sin perturbación, con turbulencia ligera y con la del MROC; "
                "A y P: regla de los autores y progresiva. Media de las 10 semillas (mínimo y máximo); "
                "el PID es uno solo. * Solo descriptiva")
-    for crit, dec, nom, cap in (("exito", 1, "cap5_exito.tex", "Éxito ({\\spanishplainpercent\\%}) por controlador y escenario."),
+    for crit, dec, nom, cap in (("exito", 1, "cap5_exito.tex", "Éxito (\\protect\\spanishplainpercent\\%) por controlador y escenario."),
                                 ("suavidad", 2, "cap5_suavidad.tex",
                                  "Variación de control (s\\textsuperscript{\\textminus 1}) por controlador y escenario.")):
         filas = []
