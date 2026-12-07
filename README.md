@@ -19,6 +19,8 @@ documentacion del protocolo.
 | `config/`, `scenarios/`, `patches/` | Configuracion del avion y del entorno, escenarios de viento, parche de Gymnasium |
 | `datos/` | Datos derivados de los METAR, evaluaciones y resultados del analisis (`datos/README.md`) |
 | `modelos/` | Los 60 agentes entrenados con sus registros, y los agentes de los ensayos previos |
+| `scenarios_100m/` | Escenarios del MROC con el viento medio a 100 m, del analisis de sensibilidad (`VERIFICACION.md` §49) |
+| `evidencias/` | Cribado de la busqueda bibliografica del apartado 2.3 de la memoria |
 | `REFERENCIAS_PROTOCOLO.md` | Cada decision del protocolo con su fuente. La seccion 9 es el plan de analisis, registrado el 24 sep 2026 antes del reentrenamiento |
 | `VERIFICACION.md` | Registro de cada verificacion, defecto encontrado y correccion |
 | `FORMULARIO.md` | Las ecuaciones que implementa el codigo, con su fuente y su linea |

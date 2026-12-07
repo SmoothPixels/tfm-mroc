@@ -362,6 +362,18 @@ Escribe `datos/casos_autores/tabla.csv`. Exige el PID y los 60 agentes con sus
   agentes de la matriz archivada.
 - Verificacion de la turbulencia de Dryden (`VERIFICACION.md` §48):
   `python -m mroc.verificar_dryden` reescribe `datos/verificacion_dryden.csv`.
+- Analisis anadidos el 6 dic 2026, despues del plan y sin reentrenar
+  (`VERIFICACION.md` §49-51). Necesitan los 60 agentes de `modelos/`:
+  - viento medio a 100 m: `scripts/evaluar_viento_100m.sh` (escribe
+    `datos/viento_100m/`) y `python -m mroc.analisis_viento_100m`;
+  - referencias exigentes: `python -m mroc.casos_exigentes` (escribe
+    `datos/test_set_exigente.npy`), `scripts/evaluar_exigentes.sh` (escribe
+    `datos/exigentes/`) y `python -m mroc.analisis_exigentes`;
+  - fallos sin turbulencia: `python -m mroc.analisis_sin_turbulencia`, que
+    solo lee las evaluaciones de `datos/`.
+
+  Los dos `scripts/evaluar_*.sh` saltan los controladores que ya tienen
+  resultado; para repetirlos, borrar antes su carpeta de salida.
 - Calidad del codigo (ruff e interrogate), en su propio entorno: los
   comandos estan en `pyproject.toml`.
 
