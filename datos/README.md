@@ -18,6 +18,9 @@
 | `casos_autores/` | Evaluacion descriptiva con los casos con viento de los autores (light, moderate y severe de [C-test-cond]; `REFERENCIAS_PROTOCOLO.md` §9, punto 15; `VERIFICACION.md` §40): `eval_<controlador>_casos.csv` (con alfa y beta al arrancar y si quedan fuera de la Tabla I) y `_resumen.csv`, de `scripts/evaluar_casos_autores.sh`; `tabla.csv`, de `python -m mroc.analisis_casos_autores`. Estan el PID y los 60 agentes; `tabla.csv`, con las 10 semillas (`VERIFICACION.md` §47) |
 | `diagnostico_pid/` | Diagnostico del PID (`VERIFICACION.md` §39): exito en moderada y severa con los casos, el viento, el ruido y la velocidad del Dryden de los autores o de este trabajo, en las 16 combinaciones (`resumen.csv`) y por caso (`casos.csv`). Lo genera `python -m mroc.diagnostico_pid` |
 | `replica/` | Replica exacta de la evaluacion de los autores con sus conjuntos de prueba (`VERIFICACION.md` §16) |
+| `viento_100m/` | Evaluacion del PID y los 60 agentes en los escenarios del MROC con el viento medio a 100 m (`scenarios_100m/`), de `scripts/evaluar_viento_100m.sh` (6 dic 2026, `VERIFICACION.md` §49) |
+| `test_set_exigente.npy`, `exigentes/` | Casos con referencias exigentes (`mroc/casos_exigentes.py`) y evaluacion del PID y los 60 agentes con ellos, de `scripts/evaluar_exigentes.sh` (6 dic 2026, `VERIFICACION.md` §50) |
+| `viento_100m_run.log`, `exigentes_run.log` | Registro de esas dos ejecuciones |
 | `archivo_2026-09-23/` | Resultados anteriores al reentrenamiento: evaluaciones, linea base PID y analisis de la matriz de 3 semillas (`VERIFICACION.md` §5-11). Se conservan como historial; se obtuvieron antes de las correcciones de las secciones 13 a 20 (semilla por caso, viento medio en la evaluacion, referencia del PID, perfil de viento, ventana 2012-2025, viento horizontal y velocidad de Dryden) y no son comparables con los nuevos |
 
 ## NO incluidos (regenerables, demasiado grandes)

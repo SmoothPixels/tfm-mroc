@@ -27,6 +27,9 @@ Despues del 30 sep solo cambiaron comentarios y docstrings, los scripts de
 figuras y tablas de la memoria (`mroc/figuras_cap5.py`) y una opcion nueva de
 `mroc/potencia.py` (`--planificacion`, semillas para un estudio futuro); ni los
 resultados (`datos/`, `modelos/`) ni el codigo de `config/congelados.txt` (solo se reescribieron comentarios).
+El 6 dic 2026 se anadieron tres analisis posteriores al plan, sin reentrenar
+(secciones 49-51), con sus datos aparte: los resultados anteriores no
+cambiaron.
 
 Comprobacion en este repositorio (8 nov 2026). `python -m tests.verificar`,
 99/99 sin `--csv` (el bloque del METAR necesita `datos/MROC.csv`, que se
@@ -3954,3 +3957,48 @@ de `mroc_tipico` volado por el PID y por `ppo_prog_generico_light_s7`, elegidos
 con la regla escrita en el script; los pasos, 228 y 231, y el exito coinciden
 con `datos/eval_*_casos.csv`, lo que confirma de nuevo el determinismo de la
 evaluacion).
+
+## 49. Sensibilidad al viento a la altura de vuelo (6 de diciembre de 2026)
+
+Analisis anadido despues del plan y a la vista de los resultados,
+sin reentrenar. Los escenarios del MROC usan
+el viento medio del METAR, medido a 10 m (`REFERENCIAS_PROTOCOLO.md` §7). En
+`scenarios_100m/` estan los tres escenarios del MROC con el viento medio
+llevado a 100 m con el perfil logaritmico de la MIL-F-8785C (factor 1,427:
+6,02, 10,71 y 20,23 m/s en lugar de 4,22, 7,50 y 14,17), y el mismo W_20.
+`scripts/evaluar_viento_100m.sh` evalua el PID y los 60 agentes con los 100
+casos de [C-test] y las mismas semillas; salida en `datos/viento_100m/`.
+
+Resultado (`python -m mroc.analisis_viento_100m`): en los 18.300 pares de
+controlador y caso el exito es el mismo; la mayor diferencia relativa es la de
+la variacion de control, 0,38 %. El viento se aplica: en `mroc_extremo` la
+velocidad respecto al suelo pasa de 24,77 a 30,03 m/s, y la velocidad respecto
+al aire es la misma, 12,985 m/s. Un viento medio uniforme no cambia la
+velocidad respecto al aire, que es lo que entra en las fuerzas y momentos
+aerodinamicos.
+
+## 50. Evaluacion con referencias exigentes (6 de diciembre de 2026)
+
+Analisis descriptivo anadido despues del plan,
+sin reentrenar ni contrastes. `mroc/casos_exigentes.py` (semilla 2026) toma
+los 100 estados iniciales de [C-test] y sortea referencias de alabeo de 45 a
+60 grados y de cabeceo de 25 a 30, con signo al azar, dentro de los rangos del
+entrenamiento; escribe `datos/test_set_exigente.npy`.
+`scripts/evaluar_exigentes.sh` evalua el PID y los 60 agentes en
+`sin_turbulencia` y `mroc_severo`; salida en `datos/exigentes/`.
+
+Resultado (`python -m mroc.analisis_exigentes`): el PID acierta el 33 %
+sin turbulencia y el 42 % con `mroc_severo`. Medias por tipo de agente, de
+25,8 a 38,6 % y de 14,9 a 29,4 %; superan al PID 31 y 7 de los 60 agentes.
+El PID sigue siendo mejor en cabeceo (92-95 % frente a 61-82 %) y mas suave
+(variacion de control 0,11 y 0,31 frente a 0,23-0,37).
+
+## 51. Fallos sin turbulencia (6 de diciembre de 2026)
+
+`python -m mroc.analisis_sin_turbulencia` lee
+las evaluaciones existentes, sin simular nada. En `sin_turbulencia`, los
+agentes fallan 656 de los 6000 pares de agente y caso (10,9 %); el 74 % de esos
+fallos es solo de cabeceo y todos terminan por tiempo, con un error de cabeceo
+final de 5,1, 5,7 y 6,6 grados (cuartiles 25, 50 y 75), justo fuera de la
+banda de 5. Los mismos pares aciertan el 19 % en `generico_light`, el 22 % en
+`mroc_tipico` y el 31 % en `generico_moderate`.
