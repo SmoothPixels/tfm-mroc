@@ -1,0 +1,3 @@
+controlador,escenario,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+ppo_prog_generico_light_s5,mroc_severo,100,51.0,61.0,35.0,17.0,0.844,3.332,21.897,1.35,4.697,74.541,3.23,4.171,36.756,0.445
+ppo_prog_generico_light_s5,sin_turbulencia,100,63.0,72.0,40.0,28.0,1.046,3.875,34.602,0.586,5.882,77.41,2.993,4.657,49.614,0.26
