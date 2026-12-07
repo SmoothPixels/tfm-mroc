@@ -1,0 +1,13 @@
+{
+  "nombre": "mroc_extremo_100m",
+  "descripcion": "mroc_extremo con el viento medio llevado de 10 m a 100 m con el perfil logaritmico de la MIL-F-8785C (3.7.3.2, p. 51; z0 = 0.15 ft): 14.17 x 1.4274 = 20.23 m/s. W_20 sin cambios.",
+  "w20_knots": 25.0,
+  "viento_medio_mps": 20.23,
+  "sim_config_kw": {
+    "turbulence": true,
+    "rho": 1.0502,
+    "wind_magnitude_min": 20.23,
+    "wind_magnitude_max": 20.23
+  },
+  "notas": "Analisis de sensibilidad anadido el 6 dic 2026, despues del plan. Solo evaluacion, sin reentrenar."
+}

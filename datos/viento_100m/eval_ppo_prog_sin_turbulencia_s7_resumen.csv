@@ -1,0 +1,4 @@
+controlador,escenario,n,exito_roll_pct,exito_pitch_pct,exito_Va_pct,exito_todos_pct,rise_time_roll_s,settling_time_roll_s,overshoot_roll_pct,rise_time_pitch_s,settling_time_pitch_s,overshoot_pitch_pct,rise_time_Va_s,settling_time_Va_s,overshoot_Va_pct,control_variation_s-1
+ppo_prog_sin_turbulencia_s7,mroc_extremo_100m,100,100.0,93.0,100.0,92.0,1.271,2.112,4.93,0.314,2.257,29.183,1.232,2.506,24.36,0.641
+ppo_prog_sin_turbulencia_s7,mroc_severo_100m,100,100.0,90.0,100.0,90.0,1.34,2.106,3.782,0.314,1.971,28.786,1.089,2.475,21.55,0.456
+ppo_prog_sin_turbulencia_s7,mroc_tipico_100m,100,100.0,90.0,100.0,90.0,1.373,2.101,3.141,0.307,1.95,29.026,1.085,2.464,20.416,0.375
